@@ -6,7 +6,7 @@ module.exports = {
   name: "TRUNG TÂM BẢO HÀNH – SỬA CHỮA NHÀ BẾP QUANG NGA",
   brand: "QUANG NGA",
   slogan: "Nhanh – Chuẩn – Giá Rẻ – Uy Tín Hàng Đầu",
-  url: "https://suachuaquangnga.netlify.app",     // đổi thành tên miền thật sau khi có
+  url: "https://suabeptuquangnga.com",            // tên miền chính thức
   email: "",
   googleVerify: "LW01kF7VGaP288o8JtfWZGAlJiOAFRMDfZ07BOEsJSY"   // mã xác minh Google Search Console
 };
