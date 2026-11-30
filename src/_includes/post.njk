@@ -25,9 +25,23 @@ layout: base.njk
   </div>
   {% endif %}
 
-  <div class="prose prose-lg prose-gray mt-8 max-w-none prose-headings:font-extrabold prose-a:text-brand-600 prose-img:rounded-xl">
+  <div class="prose prose-lg prose-gray mt-8 max-w-none prose-headings:font-extrabold prose-a:text-brand-600 prose-img:rounded-xl prose-figcaption:text-center prose-figcaption:text-sm">
     {{ content | safe }}
   </div>
+
+  {% if cauHoi and cauHoi.length %}
+  <section class="mt-10" aria-labelledby="faq-bai">
+    <h2 id="faq-bai" class="text-2xl font-extrabold text-gray-900">Câu hỏi thường gặp</h2>
+    <div class="mt-4 space-y-3">
+      {% for f in cauHoi %}
+      <details class="group rounded-xl border border-gray-200 bg-white px-4 py-3">
+        <summary class="flex items-center justify-between gap-3 font-bold text-gray-900">{{ f.hoi }}<span class="text-brand-600 text-xl leading-none transition group-open:rotate-45" aria-hidden="true">+</span></summary>
+        <p class="mt-2 text-gray-700">{{ f.dap }}</p>
+      </details>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
 
   <aside class="mt-10 rounded-2xl bg-brand-600 text-white p-5 sm:p-6">
     <p class="text-xl font-extrabold">Bếp nhà bạn đang gặp lỗi này?</p>
@@ -64,7 +78,15 @@ layout: base.njk
         { "@type": "ListItem", "position": 2, "name": "Bài viết", "item": "{{ site.url }}/blog/" },
         { "@type": "ListItem", "position": 3, "name": {{ title | dump | safe }} }
       ]
-    }
+    }{% if cauHoi and cauHoi.length %},
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {%- for f in cauHoi %}
+        { "@type": "Question", "name": {{ f.hoi | dump | safe }}, "acceptedAnswer": { "@type": "Answer", "text": {{ f.dap | dump | safe }} } }{% if not loop.last %},{% endif %}
+        {%- endfor %}
+      ]
+    }{% endif %}
   ]
 }
 </script>

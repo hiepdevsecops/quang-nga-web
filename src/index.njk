@@ -17,7 +17,7 @@ title: false
       </h1>
       <p class="mt-3 text-base sm:text-lg text-gray-600">Thợ đến tận nơi kiểm tra, <b class="text-gray-900">báo giá trước — đồng ý mới sửa</b>. Bếp từ, bếp hồng ngoại, máy rửa bát, hút mùi, lò nướng, lò vi sóng.</p>
       <ul class="mt-5 space-y-2.5 text-[15px] sm:text-base text-gray-800">
-        <li class="flex gap-2.5"><svg class="size-5 shrink-0 text-call mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Kiểm tra tận nhà · <b>{{ kinhdoanh.phiKiemTraNgan }}</b></span></li>
+        <li class="flex gap-2.5"><svg class="size-5 shrink-0 text-call mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Kiểm tra tận nhà: <b>{{ kinhdoanh.phiKiemTra }}</b></span></li>
         <li class="flex gap-2.5"><svg class="size-5 shrink-0 text-call mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Linh kiện chính hãng hoặc tương đương đúng thông số, <b>báo rõ trước khi thay</b></span></li>
         <li class="flex gap-2.5"><svg class="size-5 shrink-0 text-call mt-0.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg><span>Bảo hành <b>{{ kinhdoanh.baoHanh }}</b>, có phiếu ghi rõ hạng mục</span></li>
       </ul>
@@ -29,18 +29,24 @@ title: false
         <a href="{{ zaloUrl }}" target="_blank" rel="noopener" data-zalo class="inline-flex justify-center items-center gap-2 rounded-xl bg-zalo hover:opacity-90 text-white font-extrabold text-lg px-6 py-3.5">Chat Zalo · gửi ảnh lỗi</a>
       </div>
       {% if lienhe.phone2 %}<p class="mt-3 text-sm text-gray-600">Máy bận? Gọi số thứ hai: <a href="tel:{{ lienhe.phone2 | telLink }}" data-call class="font-bold text-call">{{ lienhe.phone2 }}</a></p>{% endif %}
+      <a href="#anh-thuc-te" class="lg:hidden mt-5 grid grid-cols-3 gap-2" aria-label="Xem ảnh sửa chữa thực tế">
+        {% for f in ["thao-bep-tu-doi-do-kiem-tai-nha","mo-kinh-kiem-tra-bo-cong-suat","chay-thu-sau-khi-sua"] %}
+        <span class="ratio-img aspect-square overflow-hidden rounded-lg bg-gray-100"><img src="/uploads/thuc-te/{{ f }}.jpg" alt="Ảnh thợ Quang Nga sửa bếp từ tại nhà khách" sizes="33vw"></span>
+        {% endfor %}
+      </a>
+      <p class="lg:hidden mt-1.5 text-xs text-gray-500">Ảnh thợ Quang Nga làm tại nhà khách · <span class="text-brand-600 font-semibold">xem thêm ↓</span></p>
     </div>
     <figure class="hidden lg:block">
       <div class="ratio-img aspect-[4/5] overflow-hidden rounded-2xl shadow-lg ring-1 ring-black/5">
-        <img src="/uploads/thuc-te/tho-xu-ly-bo-mach-bep-tu.jpg" alt="Thợ Quang Nga sấy khô, xử lý bo mạch bếp từ âm tại nhà khách" loading="eager" fetchpriority="high" sizes="(min-width: 1024px) 40vw, 100vw">
+        <img src="/uploads/thuc-te/thao-bep-tu-doi-do-kiem-tai-nha.jpg" alt="Thợ Quang Nga tháo bếp từ đôi trên mặt đá, đo kiểm bằng đồng hồ tại nhà khách" loading="eager" fetchpriority="high" sizes="(min-width: 1024px) 40vw, 100vw">
       </div>
-      <figcaption class="mt-2 text-sm text-gray-500 text-center">Thợ Quang Nga xử lý bo mạch bếp từ âm tại nhà khách</figcaption>
+      <figcaption class="mt-2 text-sm text-gray-500 text-center">Tháo bếp đo kiểm ngay trên mặt đá nhà khách — không mang bếp đi</figcaption>
     </figure>
   </div>
   <div class="mx-auto max-w-6xl px-4 pb-8">
-    <p class="text-sm text-gray-500 mb-2">Sửa các hãng:</p>
+    <p class="text-sm text-gray-500 mb-2">Sửa các hãng (bấm để tra lỗi):</p>
     <p class="flex flex-wrap gap-2 text-sm font-semibold text-gray-700">
-      {% for h in ["Bosch","Munchen","Chefs","Cata","Washi","Sunhouse","Kocher","Electrolux","Teka","Hafele","Bếp nội địa Nhật"] %}<span class="rounded-full bg-white border border-gray-200 px-3 py-1">{{ h }}</span>{% endfor %}
+      {% for h in [["Bosch","bosch"],["Munchen","munchen"],["Chefs","chefs"],["Cata","cata"],["Washi","washi"],["Sunhouse","sunhouse"],["Faster","faster"],["Canzy","canzy"],["Malloca","malloca"],["Kocher","khac"],["Electrolux","khac"],["Teka","khac"],["Hafele","khac"],["Siemens","khac"],["Bếp nội địa Nhật","khac"]] %}<a href="#tra-loi" data-brand="{{ h[1] }}" class="rounded-full bg-white border border-gray-200 px-3 py-1 hover:border-brand-600 hover:text-brand-700">{{ h[0] }}</a>{% endfor %}
     </p>
   </div>
 </section>

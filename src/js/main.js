@@ -209,6 +209,13 @@
     });
   });
   renderCodes();
+  // Chip hang o hero: chon san hang trong cong cu
+  $$("[data-brand]").forEach(function (chip) {
+    chip.addEventListener("click", function () {
+      var r = $("input[name=hang][value='" + chip.getAttribute("data-brand") + "']", tool);
+      if (r && !r.checked) { r.checked = true; r.dispatchEvent(new Event("change")); }
+    });
+  });
 
   // Zalo: chep san tinh trang de khach dan vao chat
   var zc = $("[data-zalo-copy]", tool);

@@ -1,0 +1,10 @@
+{#- Dung trong bai viet: {% set ids = ["phim","bodieukhien"] %}{% include "gia-tham-khao.njk" %} -#}
+<div class="not-prose my-6 rounded-xl border border-gray-200 bg-gray-50 p-4">
+  <p class="font-bold text-gray-900">Chi phí tham khảo{% if banggia.nhap and site.context != "production" %} <span class="ml-1 rounded bg-amber-100 text-amber-900 text-[11px] font-bold px-1.5 py-0.5">SỐ NHÁP</span>{% endif %}</p>
+  <ul class="mt-2 divide-y divide-gray-200 text-[15px]">
+    {%- for m in banggia.hangMuc %}{% if m.id in ids %}
+    <li class="flex flex-col sm:flex-row sm:justify-between gap-0.5 py-2"><span class="text-gray-800">{{ m.ten }}</span><b class="text-accent-600">{{ m.gia }}</b></li>
+    {%- endif %}{% endfor %}
+  </ul>
+  <p class="mt-2 text-xs text-gray-500">{{ banggia.ghiChu }} <a href="/#bang-gia" class="underline">Xem đủ bảng giá</a>.</p>
+</div>

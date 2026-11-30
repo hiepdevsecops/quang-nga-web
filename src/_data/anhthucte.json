@@ -1,10 +1,6 @@
 {
   "items": [
     {
-      "file": "/uploads/thuc-te/thao-bep-tu-doi-do-kiem-tai-nha.jpg",
-      "chuThich": "Tháo bếp từ đôi ngay trên mặt đá, đo kiểm bằng đồng hồ tại nhà khách"
-    },
-    {
       "file": "/uploads/thuc-te/mo-kinh-kiem-tra-bo-cong-suat.jpg",
       "chuThich": "Mở mặt kính kiểm tra bo công suất bếp từ âm"
     },
@@ -19,6 +15,10 @@
     {
       "file": "/uploads/thuc-te/thao-bep-tu-kiem-tra-mam-tu.jpg",
       "chuThich": "Tháo bếp kiểm tra mâm từ, bo điều khiển"
+    },
+    {
+      "file": "/uploads/thuc-te/nhac-mat-kinh-bep-tu.jpg",
+      "chuThich": "Nhấc bếp âm lên ngay trên mặt đá, không tháo tủ"
     },
     {
       "file": "/uploads/thuc-te/chay-thu-sau-khi-sua.jpg",

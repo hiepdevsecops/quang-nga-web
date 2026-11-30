@@ -44,6 +44,15 @@ collections:
           - { label: "Từ khóa / Thẻ chủ đề", name: "keywords", widget: "list", required: false, hint: "Mỗi từ khóa gõ rồi Enter, vd: sửa bếp từ, lỗi E3, thay mặt kính. Sẽ hiện thành thẻ dưới bài viết." }
       - { label: "Ảnh đại diện", name: "cover", widget: "image", required: false }
       - { label: "Video (link YouTube)", name: "video", widget: "string", required: false, hint: "Dán link YouTube nếu có, vd https://youtu.be/abc12345678 — để trống nếu không dùng" }
+      - label: "Câu hỏi thường gặp (FAQ)"
+        name: "cauHoi"
+        widget: "list"
+        required: false
+        summary: "{{fields.hoi}}"
+        hint: "2–4 câu hỏi khách hay hỏi về chủ đề bài. Hiện cuối bài và giúp lên Google."
+        fields:
+          - { label: "Câu hỏi", name: "hoi", widget: "string" }
+          - { label: "Trả lời", name: "dap", widget: "text" }
       - { label: "Nội dung", name: "body", widget: "markdown" }
 
   - name: "caidat"
