@@ -121,3 +121,14 @@ collections:
             fields:
               - { label: "Câu hỏi", name: "hoi", widget: "string" }
               - { label: "Trả lời", name: "dap", widget: "text" }
+
+      - name: "tracking"
+        label: "Đo lường quảng cáo (GA4, Google Ads)"
+        file: "src/_data/tracking.json"
+        description: "Để trống thì web không nạp mã theo dõi nào. Lấy mã trong GA4 và Google Ads → Chuyển đổi."
+        fields:
+          - { label: "GA4 Measurement ID", name: "ga4", widget: "string", required: false, hint: "Dạng G-XXXXXXXXXX" }
+          - { label: "Google Ads ID", name: "adsId", widget: "string", required: false, hint: "Dạng AW-123456789" }
+          - { label: "Nhãn chuyển đổi: bấm Gọi", name: "adsLabelGoi", widget: "string", required: false, hint: "Phần sau dấu / trong send_to" }
+          - { label: "Nhãn chuyển đổi: bấm Zalo", name: "adsLabelZalo", widget: "string", required: false }
+          - { label: "Nhãn chuyển đổi: gửi form đặt lịch", name: "adsLabelForm", widget: "string", required: false }

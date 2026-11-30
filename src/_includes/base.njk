@@ -44,6 +44,17 @@
   "knowsAbout": ["Sửa bếp từ", "Thay mặt kính bếp từ", "Sửa bếp hồng ngoại", "Sửa máy rửa bát", "Sửa máy hút mùi", "Sửa lò nướng", "Sửa lò vi sóng"]
 }
 </script>
+{% if tracking.ga4 or tracking.adsId %}
+<script>
+  // GA4 / Google Ads: chi nap khi da dien ma trong /admin -> "Đo lường quảng cáo". Nap tre de khong anh huong toc do.
+  window.dataLayer = window.dataLayer || []; function gtag(){ dataLayer.push(arguments); }
+  gtag("js", new Date());
+  {% if tracking.ga4 %}gtag("config", "{{ tracking.ga4 }}");{% endif %}
+  {% if tracking.adsId %}gtag("config", "{{ tracking.adsId }}");{% endif %}
+  window.QN_TRACK = {{ tracking | json | safe }};
+  addEventListener("load", function () { setTimeout(function () { var s = document.createElement("script"); s.async = true; s.src = "https://www.googletagmanager.com/gtag/js?id={{ tracking.ga4 or tracking.adsId }}"; document.head.appendChild(s); }, 1500); });
+</script>
+{% endif %}
 <script>
   // Link moi/khoi phuc mat khau cua Netlify Identity tro ve trang chu -> chuyen sang /admin/ (widget chi nap o admin)
   if (/(invite|recovery|confirmation|email_change)_token=/.test(location.hash)) location.replace("/admin/" + location.hash);
@@ -124,6 +135,7 @@
       <a class="block hover:text-white" href="/#quy-trinh">Quy trình &amp; cam kết</a>
       <a class="block hover:text-white" href="/#cau-hoi">Câu hỏi thường gặp</a>
       <a class="block hover:text-white" href="/blog/">Bài viết &amp; mẹo hay</a>
+      <a class="block hover:text-white" href="/chinh-sach-bao-mat/">Chính sách bảo mật</a>
     </nav>
   </div>
   <p class="border-t border-white/10 text-center text-xs py-4 px-4">© 2026 {{ site.name }}</p>

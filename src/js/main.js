@@ -15,6 +15,22 @@
     toastTimer = setTimeout(function () { t.classList.add("hidden"); }, 3500);
   }
 
+  // ---------- Do luong (GA4 + Google Ads), chi chay khi da cau hinh ----------
+  function track(ev, params, adsLabel) {
+    if (typeof window.gtag !== "function") return;
+    window.gtag("event", ev, params || {});
+    var T = window.QN_TRACK || {};
+    if (T.adsId && adsLabel && T[adsLabel]) window.gtag("event", "conversion", { send_to: T.adsId + "/" + T[adsLabel] });
+  }
+  window.qnTrack = track;
+  document.addEventListener("click", function (e) {
+    var a = e.target.closest("[data-call],[data-zalo]");
+    if (!a) return;
+    if (a.hasAttribute("data-call")) track("click_call", { link_url: a.getAttribute("href") }, "adsLabelGoi");
+    else track("click_zalo", {}, "adsLabelZalo");
+  });
+  if (location.pathname === "/cam-on/") track("generate_lead", { form: "dangky" }, "adsLabelForm");
+
   // ---------- Hop thoai (menu dien thoai, chon so goi) ----------
   function dialog(id, openSel, closeSel) {
     var el = document.getElementById(id);
@@ -161,6 +177,7 @@
 
   function pick(key) {
     state.pick = key;
+    track("use_error_tool", { hang: brand().id, chon: key });
     $$("[data-pick]", tool).forEach(function (b) { b.setAttribute("aria-pressed", String(b.getAttribute("data-pick") === key)); });
     var p = key.split(":");
     if (p[0] === "ht") {

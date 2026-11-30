@@ -2,7 +2,7 @@
 title: "5 dấu hiệu bếp từ nhà bạn cần được sửa ngay"
 date: 2026-06-15
 excerpt: "Bếp kêu tít liên tục, nóng chậm, tự tắt giữa chừng... là những dấu hiệu không nên bỏ qua."
-cover: "/uploads/cover-bep-tu.svg"
+cover: "/uploads/thuc-te/thao-bep-tu-doi-do-kiem-tai-nha.jpg"
 ---
 
 Bếp từ là thiết bị bền, nhưng sau thời gian dài sử dụng vẫn có thể gặp lỗi. Nhận biết sớm giúp bạn tránh hư hỏng nặng và tiết kiệm chi phí sửa chữa.

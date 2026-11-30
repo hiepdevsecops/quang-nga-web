@@ -68,6 +68,7 @@ export default function (eleventyConfig) {
     const n = max || 140;
     return text.length > n ? text.slice(0, n) + "…" : text;
   });
+  eleventyConfig.addFilter("encodeURI", (s) => encodeURI(String(s || "")));
   eleventyConfig.addFilter("json", (v) => JSON.stringify(v).replace(/</g, "\\u003c"));
   // Thay "{{ kinhdoanh.x }}" trong chuoi du lieu (FAQ) bang gia tri that
   eleventyConfig.addFilter("fill", (s, kd) =>

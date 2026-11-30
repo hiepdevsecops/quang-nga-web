@@ -10,7 +10,7 @@ seo:
     - "lỗi E3 bếp từ"
     - "bếp từ báo lỗi"
     - "sửa bếp từ tại nhà"
-cover: "/uploads/cover-bep-tu.svg"
+cover: "/uploads/thuc-te/kiem-tra-linh-kien-bo-mach.jpg"
 video: ""
 ---
 
