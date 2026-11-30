@@ -44,6 +44,15 @@ collections:
           - { label: "Từ khóa / Thẻ chủ đề", name: "keywords", widget: "list", required: false, hint: "Mỗi từ khóa gõ rồi Enter, vd: sửa bếp từ, lỗi E3, thay mặt kính. Sẽ hiện thành thẻ dưới bài viết." }
       - { label: "Ảnh đại diện", name: "cover", widget: "image", required: false }
       - { label: "Video (link YouTube)", name: "video", widget: "string", required: false, hint: "Dán link YouTube nếu có, vd https://youtu.be/abc12345678 — để trống nếu không dùng" }
+      - label: "Câu hỏi thường gặp (FAQ)"
+        name: "cauHoi"
+        widget: "list"
+        required: false
+        summary: "{{fields.hoi}}"
+        hint: "2–4 câu hỏi khách hay hỏi về chủ đề bài. Hiện cuối bài và giúp lên Google."
+        fields:
+          - { label: "Câu hỏi", name: "hoi", widget: "string" }
+          - { label: "Trả lời", name: "dap", widget: "text" }
       - { label: "Nội dung", name: "body", widget: "markdown" }
 
   - name: "caidat"
@@ -61,3 +70,74 @@ collections:
           - { label: "Khu vực phục vụ", name: "area", widget: "string", required: false }
           - { label: "Giờ làm việc / Hỗ trợ", name: "hours", widget: "string", required: false }
           - { label: "Bản đồ – tìm theo", name: "mapQuery", widget: "string", required: false, hint: "Dán địa chỉ đầy đủ để ghim Google Map đúng điểm" }
+
+      - name: "kinhdoanh"
+        label: "Cam kết, phí kiểm tra, bảo hành"
+        file: "src/_data/goc/kinhdoanh.json"
+        description: "Hiện ở đầu trang, quy trình, câu hỏi thường gặp, chân trang"
+        fields:
+          - { label: "Còn là SỐ NHÁP?", name: "nhap", widget: "boolean", default: true, hint: "Còn tick: web chính thức ẨN phí kiểm tra, thời gian có mặt, số tháng bảo hành, giờ làm (thay bằng câu chung). Điền số thật rồi bỏ tick để hiện." }
+          - { label: "Phí kiểm tra (câu đầy đủ)", name: "phiKiemTra", widget: "string", hint: "VD: Miễn phí kiểm tra nếu đồng ý sửa · không sửa thu 100.000đ phí đi lại" }
+          - { label: "Phí kiểm tra (ngắn, hiện ở đầu trang)", name: "phiKiemTraNgan", widget: "string", hint: "VD: miễn phí nếu sửa" }
+          - { label: "Thời gian có mặt", name: "thoiGianCoMat", widget: "string", hint: "VD: 30–60 phút" }
+          - { label: "Thời hạn bảo hành", name: "baoHanh", widget: "string", hint: "VD: 3–6 tháng" }
+          - { label: "Khu vực phục vụ", name: "khuVuc", widget: "string" }
+          - { label: "Giờ làm việc (chữ)", name: "gioLamViec", widget: "string" }
+          - { label: "Giờ mở cửa (cho Google)", name: "gioMo", widget: "string", hint: "Dạng 07:00" }
+          - { label: "Giờ đóng cửa (cho Google)", name: "gioDong", widget: "string", hint: "Dạng 21:00" }
+          - { label: "Cam kết linh kiện", name: "linhKien", widget: "string" }
+          - { label: "Sửa tại nhà / mang về", name: "suaTaiNha", widget: "string" }
+
+      - name: "banggia"
+        label: "Bảng giá tham khảo"
+        file: "src/_data/goc/banggia.json"
+        description: "Bảng giá ở trang chủ và giá hiện trong công cụ Tra lỗi. KHÔNG đổi ô Mã (id) — công cụ tra lỗi dùng mã này."
+        fields:
+          - { label: "Còn là SỐ NHÁP?", name: "nhap", widget: "boolean", default: true, hint: "Còn tick: web chính thức ẨN toàn bộ giá. Điền giá thật rồi bỏ tick để hiện." }
+          - { label: "Ghi chú dưới bảng giá", name: "ghiChu", widget: "text" }
+          - label: "Hạng mục"
+            name: "hangMuc"
+            widget: "list"
+            summary: "{{fields.ten}} — {{fields.gia}}"
+            fields:
+              - { label: "Mã (không dấu, không đổi)", name: "id", widget: "string" }
+              - { label: "Tên hạng mục", name: "ten", widget: "string" }
+              - { label: "Giá", name: "gia", widget: "string", hint: "VD: 400.000 – 1.100.000đ" }
+              - { label: "Mô tả ngắn", name: "moTa", widget: "string", required: false }
+
+      - name: "anhthucte"
+        label: "Ảnh thực tế"
+        file: "src/_data/anhthucte.json"
+        description: "Ảnh/video thợ làm tại nhà khách. Ảnh đầu tiên hiện to nhất. Web tự nén ảnh, cứ tải ảnh gốc lên."
+        fields:
+          - label: "Danh sách ảnh"
+            name: "items"
+            widget: "list"
+            summary: "{{fields.chuThich}}"
+            fields:
+              - { label: "Ảnh hoặc video MP4", name: "file", widget: "file" }
+              - { label: "Chú thích", name: "chuThich", widget: "string", required: false }
+
+      - name: "faq"
+        label: "Câu hỏi thường gặp"
+        file: "src/_data/faq.json"
+        description: "Có thể chèn {{ kinhdoanh.baoHanh }}, {{ kinhdoanh.phiKiemTra }}… để tự lấy số ở mục Cam kết."
+        fields:
+          - label: "Câu hỏi"
+            name: "items"
+            widget: "list"
+            summary: "{{fields.hoi}}"
+            fields:
+              - { label: "Câu hỏi", name: "hoi", widget: "string" }
+              - { label: "Trả lời", name: "dap", widget: "text" }
+
+      - name: "tracking"
+        label: "Đo lường quảng cáo (GA4, Google Ads)"
+        file: "src/_data/tracking.json"
+        description: "Để trống thì web không nạp mã theo dõi nào. Lấy mã trong GA4 và Google Ads → Chuyển đổi."
+        fields:
+          - { label: "GA4 Measurement ID", name: "ga4", widget: "string", required: false, hint: "Dạng G-XXXXXXXXXX" }
+          - { label: "Google Ads ID", name: "adsId", widget: "string", required: false, hint: "Dạng AW-123456789" }
+          - { label: "Nhãn chuyển đổi: bấm Gọi", name: "adsLabelGoi", widget: "string", required: false, hint: "Phần sau dấu / trong send_to" }
+          - { label: "Nhãn chuyển đổi: bấm Zalo", name: "adsLabelZalo", widget: "string", required: false }
+          - { label: "Nhãn chuyển đổi: gửi form đặt lịch", name: "adsLabelForm", widget: "string", required: false }

@@ -10,7 +10,7 @@ seo:
     - "bếp từ không nhận nồi"
     - "bếp từ kêu tít"
     - "sửa bếp từ tại nhà"
-cover: "/uploads/cover-bep-tu.svg"
+cover: "/uploads/thuc-te/thao-bep-tu-kiem-tra-mam-tu.jpg"
 video: ""
 ---
 

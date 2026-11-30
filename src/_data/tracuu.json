@@ -1,0 +1,397 @@
+{
+  "_ghiChu": "Du lieu cong cu Tra loi & du toan. hangMuc tro toi id trong banggia.json. khanCap: dung-ngay | som | tu-kiem-tra. Chi ghi nghia ma khi co nguon; ma khong co -> 'Ma khac' (tho xac nhan).",
+  "hang": [
+    {
+      "id": "bosch",
+      "ten": "Bosch",
+      "bangMa": "bosch"
+    },
+    {
+      "id": "munchen",
+      "ten": "Munchen",
+      "bangMa": "chung"
+    },
+    {
+      "id": "chefs",
+      "ten": "Chefs",
+      "bangMa": "chefs"
+    },
+    {
+      "id": "cata",
+      "ten": "Cata",
+      "bangMa": "chung"
+    },
+    {
+      "id": "washi",
+      "ten": "Washi",
+      "bangMa": "chung"
+    },
+    {
+      "id": "sunhouse",
+      "ten": "Sunhouse",
+      "bangMa": "chung"
+    },
+    {
+      "id": "faster",
+      "ten": "Faster",
+      "bangMa": "chung"
+    },
+    {
+      "id": "canzy",
+      "ten": "Canzy",
+      "bangMa": "chung"
+    },
+    {
+      "id": "malloca",
+      "ten": "Malloca",
+      "bangMa": "chung"
+    },
+    {
+      "id": "khac",
+      "ten": "Hãng khác",
+      "bangMa": "chung"
+    }
+  ],
+  "ghiChuBangMa": {
+    "bosch": "Theo tài liệu hỗ trợ của Bosch. Giữ phím vùng nấu để xem mã đầy đủ.",
+    "chefs": "Theo trang hỗ trợ của Chef's.",
+    "chung": "Bảng mã phổ biến của bếp từ phổ thông — nghĩa có thể khác theo đời máy. Gửi ảnh mã lỗi qua Zalo để thợ xác nhận."
+  },
+  "hienTuong": [
+    {
+      "id": "khong-len-nguon",
+      "ten": "Không lên nguồn, bấm không phản hồi",
+      "khanCap": "som",
+      "nguyenNhan": [
+        "Mất điện ở ổ cắm, aptomat hoặc cầu chì trong nhà",
+        "Đứt cầu chì bên trong bếp",
+        "Hỏng bo nguồn / IC nguồn"
+      ],
+      "tuKiemTra": "Thử ổ cắm bằng thiết bị khác, bật lại aptomat. Nguồn vẫn ổn mà bếp im lìm thì gọi thợ — đừng tự mở bếp.",
+      "hangMuc": [
+        "kiemtra",
+        "bonguon"
+      ]
+    },
+    {
+      "id": "nhay-aptomat",
+      "ten": "Bật lên là nhảy aptomat",
+      "khanCap": "dung-ngay",
+      "nguyenNhan": [
+        "Chập sò công suất (IGBT)",
+        "Hỏng cầu diode, tụ trên bo công suất",
+        "Nước tràn vào mạch"
+      ],
+      "tuKiemTra": "Không bật lại nhiều lần — mỗi lần chập có thể cháy thêm linh kiện. Ngắt aptomat và gọi thợ.",
+      "hangMuc": [
+        "igbt",
+        "bonguon"
+      ]
+    },
+    {
+      "id": "vo-kinh",
+      "ten": "Nứt, vỡ mặt kính",
+      "khanCap": "dung-ngay",
+      "nguyenNhan": [
+        "Va đập, rơi vật nặng",
+        "Sốc nhiệt (nồi nóng gặp nước lạnh)",
+        "Kính kém chất lượng"
+      ],
+      "tuKiemTra": "Ngừng dùng ngay, ngắt aptomat: nước và dầu mỡ lọt qua vết nứt dễ gây chập, giật điện.",
+      "hangMuc": [
+        "kinh"
+      ]
+    },
+    {
+      "id": "khong-nhan-noi",
+      "ten": "Không nhận nồi",
+      "khanCap": "som",
+      "nguyenNhan": [
+        "Nồi không nhiễm từ hoặc đáy quá nhỏ",
+        "Hỏng mạch nhận nồi / sò công suất",
+        "Mâm từ (cuộn dây) suy yếu"
+      ],
+      "tuKiemTra": "Thử nam châm vào đáy nồi: không hút là nồi không dùng được cho bếp từ. Thử nồi khác vẫn không nhận thì gọi thợ.",
+      "hangMuc": [
+        "igbt",
+        "bonguon",
+        "mamtu"
+      ]
+    },
+    {
+      "id": "dun-yeu",
+      "ten": "Đun yếu, lâu sôi, tự ngắt giữa chừng",
+      "khanCap": "som",
+      "nguyenNhan": [
+        "Quạt tản nhiệt bẩn hoặc yếu",
+        "Cảm biến nhiệt sai",
+        "Sò công suất xuống cấp"
+      ],
+      "tuKiemTra": "Kiểm tra khe thoát gió dưới bếp có bị bịt không (hộc tủ kín, giẻ lau…). Lỗi lặp lại thì gọi thợ.",
+      "hangMuc": [
+        "quat",
+        "cambien",
+        "igbt"
+      ]
+    },
+    {
+      "id": "keu-to",
+      "ten": "Kêu to, rè rè, quạt ồn",
+      "khanCap": "som",
+      "nguyenNhan": [
+        "Quạt khô dầu, bám bụi",
+        "Mâm từ lỏng hoặc hỏng",
+        "Nồi đáy mỏng (kêu nhẹ là bình thường)"
+      ],
+      "tuKiemTra": "Thử nồi đáy dày khác. Nếu vẫn kêu to hoặc có tiếng lạch cạch thì gọi thợ.",
+      "hangMuc": [
+        "quat",
+        "mamtu"
+      ]
+    },
+    {
+      "id": "liet-phim",
+      "ten": "Liệt phím, tự bật/tắt, màn hình nhấp nháy",
+      "khanCap": "som",
+      "nguyenNhan": [
+        "Mặt kính ướt, dính dầu mỡ hoặc có vật đè lên phím",
+        "Ẩm mạch (hay gặp mùa nồm)",
+        "Hỏng bo cảm ứng"
+      ],
+      "tuKiemTra": "Lau khô mặt bếp, bỏ hết đồ đặt trên vùng phím, tắt aptomat 30 giây rồi bật lại.",
+      "hangMuc": [
+        "phim",
+        "bodieukhien"
+      ]
+    },
+    {
+      "id": "mui-khet",
+      "ten": "Có mùi khét, khói, tia lửa",
+      "khanCap": "dung-ngay",
+      "nguyenNhan": [
+        "Cháy linh kiện trên bo nguồn / bo công suất",
+        "Dây nguồn, cầu đấu bị lỏng hoặc cháy"
+      ],
+      "tuKiemTra": "Ngắt aptomat ngay, không cắm lại. Gọi thợ kiểm tra cả đường dây cấp điện.",
+      "hangMuc": [
+        "bonguon",
+        "igbt"
+      ]
+    }
+  ],
+  "bangMa": {
+    "bosch": [
+      {
+        "ma": "F1 / F6",
+        "nghia": "Vùng nấu quá nóng nên bếp tự tắt.",
+        "khanCap": "tu-kiem-tra",
+        "tuKiemTra": "Chờ nguội rồi bật lại. Lặp lại thường xuyên thì gọi thợ kiểm tra quạt, cảm biến.",
+        "hangMuc": [
+          "quat",
+          "cambien"
+        ],
+        "nguon": "https://www.bosch-home.com/us/owner-support/cooktops/error-codes/induction"
+      },
+      {
+        "ma": "F2 / F4",
+        "nghia": "Mạch điện tử quá nóng.",
+        "khanCap": "tu-kiem-tra",
+        "tuKiemTra": "Chờ nguội, chạm phím rồi nấu tiếp. Hay bị lại thường do quạt tản nhiệt bẩn/yếu hoặc hộc tủ không thoáng.",
+        "hangMuc": [
+          "quat"
+        ],
+        "nguon": "https://www.bosch-home.com/us/owner-support/cooktops/error-codes/induction"
+      },
+      {
+        "ma": "F5",
+        "nghia": "Có nồi nóng đặt gần bảng điều khiển.",
+        "khanCap": "tu-kiem-tra",
+        "tuKiemTra": "Nhấc nồi ra khỏi vùng phím.",
+        "hangMuc": [],
+        "nguon": "https://www.bosch-home.com/us/owner-support/cooktops/error-codes/induction"
+      },
+      {
+        "ma": "F8",
+        "nghia": "Vùng nấu chạy quá lâu không đổi cài đặt — chế độ an toàn, không phải hỏng.",
+        "khanCap": "tu-kiem-tra",
+        "tuKiemTra": "Chạm phím và cài lại mức nấu.",
+        "hangMuc": [],
+        "nguon": "https://www.bosch-home.com/us/owner-support/cooktops/error-codes/induction"
+      },
+      {
+        "ma": "U400 / E9000 / E9010",
+        "nghia": "Điện áp nguồn sai hoặc đấu nối nguồn chưa đúng.",
+        "khanCap": "dung-ngay",
+        "tuKiemTra": "Ngừng dùng. Cần thợ kiểm tra điện áp và sơ đồ đấu dây — để lâu có thể hỏng bo mạch.",
+        "hangMuc": [
+          "kiemtra"
+        ],
+        "nguon": "https://www.bosch-home.com/us/owner-support/cooktops/error-codes/induction"
+      },
+      {
+        "ma": "E0513",
+        "nghia": "Lỗi giao tiếp giữa bo điều khiển và bo công suất. Nếu báo ngay sau khi lắp mới thì thường do đấu nguồn sai.",
+        "khanCap": "som",
+        "tuKiemTra": "Tắt aptomat 1 phút rồi bật lại. Còn báo thì cần thợ kiểm tra dây nối, đấu nguồn trước khi tính tới thay bo.",
+        "hangMuc": [
+          "kiemtra",
+          "bodieukhien",
+          "bonguon"
+        ],
+        "nguon": "https://baohanheu.com/ma-loi-bep-tu-bosch-moi-nhat/"
+      },
+      {
+        "ma": "Toàn bộ màn hình nhấp nháy",
+        "nghia": "Bảng điều khiển bị ướt hoặc có vật đè lên.",
+        "khanCap": "tu-kiem-tra",
+        "tuKiemTra": "Lau khô, bỏ vật trên vùng phím.",
+        "hangMuc": [
+          "phim"
+        ],
+        "nguon": "https://www.bosch-home.com/us/owner-support/cooktops/error-codes/induction"
+      },
+      {
+        "ma": "Er22",
+        "nghia": "Thường liên quan phím cảm ứng bị đè/ướt lâu hoặc bo cảm ứng — thợ cần kiểm tra để xác nhận.",
+        "khanCap": "som",
+        "tuKiemTra": "Lau khô mặt bếp, tắt aptomat 30 giây rồi bật lại.",
+        "hangMuc": [
+          "phim",
+          "bodieukhien"
+        ],
+        "nguon": ""
+      }
+    ],
+    "chefs": [
+      {
+        "ma": "E0",
+        "nghia": "Chưa đặt nồi, hoặc nồi không dùng được cho bếp từ.",
+        "khanCap": "tu-kiem-tra",
+        "tuKiemTra": "Thử nam châm vào đáy nồi: không hút là nồi không dùng được.",
+        "hangMuc": [
+          "igbt",
+          "mamtu"
+        ],
+        "nguon": "https://chefs.com.vn/mot-so-bao-loi-thuong-gap-cua-bep-tu"
+      },
+      {
+        "ma": "E1",
+        "nghia": "Bếp quá nóng.",
+        "khanCap": "tu-kiem-tra",
+        "tuKiemTra": "Tắt bếp, nhấc nồi, kiểm tra khe thông gió, chờ 10–15 phút.",
+        "hangMuc": [
+          "quat",
+          "cambien"
+        ],
+        "nguon": "https://chefs.com.vn/mot-so-bao-loi-thuong-gap-cua-bep-tu"
+      },
+      {
+        "ma": "E2",
+        "nghia": "Nồi trên bếp đang trống (đun khô).",
+        "khanCap": "tu-kiem-tra",
+        "tuKiemTra": "Cho thức ăn/nước vào nồi; vẫn lỗi thì tắt và để nguội ít nhất 10 phút.",
+        "hangMuc": [
+          "cambien"
+        ],
+        "nguon": "https://chefs.com.vn/mot-so-bao-loi-thuong-gap-cua-bep-tu"
+      },
+      {
+        "ma": "E3",
+        "nghia": "Điện trong nhà quá tải hoặc chập chờn.",
+        "khanCap": "som",
+        "tuKiemTra": "Kiểm tra aptomat, cầu chì; tắt bớt thiết bị công suất lớn; để bếp nguội 10 phút.",
+        "hangMuc": [
+          "kiemtra",
+          "bonguon"
+        ],
+        "nguon": "https://chefs.com.vn/mot-so-bao-loi-thuong-gap-cua-bep-tu"
+      }
+    ],
+    "chung": [
+      {
+        "ma": "E0",
+        "nghia": "Không có nồi, nồi không nhiễm từ hoặc sai kích thước.",
+        "khanCap": "tu-kiem-tra",
+        "tuKiemTra": "Đặt nồi đúng loại; vẫn lỗi thì tắt điện 30 giây rồi bật lại.",
+        "hangMuc": [
+          "igbt",
+          "mamtu"
+        ],
+        "nguon": "https://www.dienmayxanh.com/kinh-nghiem-hay/cac-ma-bao-loi-thuong-hay-gap-cua-bep-tu-581659"
+      },
+      {
+        "ma": "E1",
+        "nghia": "Đun công suất cao quá lâu, quạt làm mát quá tải, hoặc điện áp không ổn định.",
+        "khanCap": "som",
+        "tuKiemTra": "Tắt bếp cho nghỉ; kiểm tra điện áp. Lặp lại thì gọi thợ.",
+        "hangMuc": [
+          "quat",
+          "bonguon"
+        ],
+        "nguon": "https://www.dienmayxanh.com/kinh-nghiem-hay/cac-ma-bao-loi-thuong-hay-gap-cua-bep-tu-581659"
+      },
+      {
+        "ma": "E2",
+        "nghia": "Nhiệt độ nồi quá cao: nồi trống, nồi không bắt từ hoặc quá nhỏ.",
+        "khanCap": "tu-kiem-tra",
+        "tuKiemTra": "Không để nồi trống trên bếp, chờ nguội rồi dùng lại.",
+        "hangMuc": [
+          "cambien"
+        ],
+        "nguon": "https://www.dienmayxanh.com/kinh-nghiem-hay/cac-ma-bao-loi-thuong-hay-gap-cua-bep-tu-581659"
+      },
+      {
+        "ma": "E3",
+        "nghia": "Quá nhiệt do khe thông gió bị bịt hoặc quạt ngừng chạy.",
+        "khanCap": "som",
+        "tuKiemTra": "Tắt bếp, thông thoáng khe gió. Quạt không quay thì gọi thợ.",
+        "hangMuc": [
+          "quat"
+        ],
+        "nguon": "https://www.dienmayxanh.com/kinh-nghiem-hay/cac-ma-bao-loi-thuong-hay-gap-cua-bep-tu-581659"
+      },
+      {
+        "ma": "E4",
+        "nghia": "Lỗi cảm biến nhiệt.",
+        "khanCap": "som",
+        "tuKiemTra": "Tắt bếp, chờ ít nhất 10 phút rồi thử lại.",
+        "hangMuc": [
+          "cambien"
+        ],
+        "nguon": "https://www.dienmayxanh.com/kinh-nghiem-hay/cac-ma-bao-loi-thuong-hay-gap-cua-bep-tu-581659"
+      },
+      {
+        "ma": "E5",
+        "nghia": "Cảm biến quá tải do đun công suất cao lâu, hoặc sò công suất (IGBT) hao mòn.",
+        "khanCap": "som",
+        "tuKiemTra": "Nhấc nồi, ngắt điện, để nguội 10–15 phút.",
+        "hangMuc": [
+          "cambien",
+          "igbt"
+        ],
+        "nguon": "https://www.dienmayxanh.com/kinh-nghiem-hay/cac-ma-bao-loi-thuong-hay-gap-cua-bep-tu-581659"
+      },
+      {
+        "ma": "E6",
+        "nghia": "Quạt tản nhiệt gặp vấn đề.",
+        "khanCap": "som",
+        "tuKiemTra": "Tắt bếp, kiểm tra quạt và khe thoát khí, nghỉ 10–15 phút.",
+        "hangMuc": [
+          "quat"
+        ],
+        "nguon": "https://www.dienmayxanh.com/kinh-nghiem-hay/cac-ma-bao-loi-thuong-hay-gap-cua-bep-tu-581659"
+      },
+      {
+        "ma": "Er22",
+        "nghia": "Thường liên quan phím cảm ứng bị đè/ướt lâu hoặc bo cảm ứng — thợ cần kiểm tra để xác nhận.",
+        "khanCap": "som",
+        "tuKiemTra": "Lau khô mặt bếp, tắt aptomat 30 giây rồi bật lại.",
+        "hangMuc": [
+          "phim",
+          "bodieukhien"
+        ],
+        "nguon": ""
+      }
+    ]
+  }
+}

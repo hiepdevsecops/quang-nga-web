@@ -7,7 +7,7 @@ eleventyExcludeFromCollections: true
 {%- for item in collections.all %}
   {%- if "/admin/" not in item.url %}
   <url>
-    <loc>{{ site.url }}{{ item.url }}</loc>
+    <loc>{{ site.url }}{{ item.url | encodeURI }}</loc>
     <lastmod>{{ item.date | dateISO }}</lastmod>
   </url>
   {%- endif %}

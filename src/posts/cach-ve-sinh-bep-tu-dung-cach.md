@@ -2,7 +2,7 @@
 title: "Cách vệ sinh bếp từ đúng để dùng bền lâu"
 date: 2026-06-10
 excerpt: "Vệ sinh sai cách có thể làm xước mặt kính và giảm tuổi thọ bếp. Cùng xem mẹo đúng chuẩn."
-cover: "/uploads/cover-ve-sinh.svg"
+cover: "/uploads/thuc-te/mat-bep-tu-4-vung.jpg"
 ---
 
 Vệ sinh đúng cách giúp bếp từ luôn sáng đẹp và bền lâu. Dưới đây là vài lưu ý đơn giản.

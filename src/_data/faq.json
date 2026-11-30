@@ -1,0 +1,11 @@
+{
+  "items": [
+    { "hoi": "Thợ đến kiểm tra có mất phí không?", "dap": "{{ kinhdoanh.phiKiemTra }}. Thợ báo giá trước, anh/chị đồng ý thì mới sửa." },
+    { "hoi": "Bao lâu thì thợ có mặt?", "dap": "Trong khu vực phục vụ, thợ thường có mặt sau {{ kinhdoanh.thoiGianCoMat }} kể từ khi chốt lịch. Giờ làm việc: {{ kinhdoanh.gioLamViec }}." },
+    { "hoi": "Có phải mang bếp về xưởng không?", "dap": "{{ kinhdoanh.suaTaiNha }}." },
+    { "hoi": "Linh kiện thay có phải hàng chính hãng không?", "dap": "{{ kinhdoanh.linhKien }}." },
+    { "hoi": "Sửa xong được bảo hành bao lâu?", "dap": "Bảo hành {{ kinhdoanh.baoHanh }} cho phần đã sửa, có phiếu bảo hành ghi rõ hạng mục, ngày sửa và số điện thoại liên hệ." },
+    { "hoi": "Quang Nga sửa những hãng bếp nào?", "dap": "Sửa bếp từ, bếp hồng ngoại các hãng phổ biến: Bosch, Munchen, Chefs, Cata, Washi, Sunhouse, Kocher, Electrolux, Teka, Hafele, bếp nội địa Nhật… và máy rửa bát, máy hút mùi, lò nướng, lò vi sóng." },
+    { "hoi": "Bếp báo mã lỗi lạ, có tự xử lý được không?", "dap": "Một số mã chỉ là cảnh báo (chưa đặt nồi, mặt bếp ướt, quá nhiệt tạm thời) — tắt bếp, lau khô, chờ nguội 10–15 phút rồi bật lại. Nếu lỗi lặp lại, nhảy aptomat hoặc có mùi khét thì ngừng dùng và gọi thợ. Dùng công cụ Tra lỗi ở đầu trang để xem nhanh." }
+  ]
+}

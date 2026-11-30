@@ -1,0 +1,8 @@
+# Netlify redirects — giu SEO cho URL cu
+# Ban nhap HTML cu (truoc khi dung Eleventy)
+/blog.html        /blog/   301
+/bai-viet.html    /blog/   301
+/admin.html       /admin/  301
+# Slug khong dau cua bai Washi -> URL goc co dau (da index)
+/bai-viet/cac-dau-hieu-cho-thay-bep-tu-washi-can-duoc-kiem-tra  /bai-viet/c%C3%A1c-d%E1%BA%A5u-hi%E1%BB%87u-cho-th%E1%BA%A5y-b%E1%BA%BFp-t%E1%BB%AB-washi-c%E1%BA%A7n-%C4%91%C6%B0%E1%BB%A3c-ki%E1%BB%83m-tra/  301
+/bai-viet/cac-dau-hieu-cho-thay-bep-tu-washi-can-duoc-kiem-tra/  /bai-viet/c%C3%A1c-d%E1%BA%A5u-hi%E1%BB%87u-cho-th%E1%BA%A5y-b%E1%BA%BFp-t%E1%BB%AB-washi-c%E1%BA%A7n-%C4%91%C6%B0%E1%BB%A3c-ki%E1%BB%83m-tra/  301

@@ -1,12 +1,13 @@
-/* ====== THÔNG TIN CỐ ĐỊNH CỦA WEBSITE ======
-   Phần này ít khi đổi (tên, thương hiệu, slogan, địa chỉ web).
-   Thông tin LIÊN HỆ (số điện thoại, Zalo, địa chỉ, bản đồ) đã tách sang
-   file lienhe.json để người vận hành tự sửa trong trang admin. */
-module.exports = {
-  name: "TRUNG TÂM BẢO HÀNH – SỬA CHỮA NHÀ BẾP QUANG NGA",
+/* ====== THONG TIN CO DINH CUA WEBSITE ======
+   Lien he (so dien thoai, Zalo, ban do) o lienhe.json; cam ket/phi kiem tra o kinhdoanh.json
+   -> nguoi van hanh tu sua trong trang /admin. */
+export default {
+  name: "Sửa Chữa Thiết Bị Bếp Quang Nga",
   brand: "QUANG NGA",
-  slogan: "Nhanh – Chuẩn – Giá Rẻ – Uy Tín Hàng Đầu",
-  url: "https://suabeptuquangnga.com",            // tên miền chính thức
+  tagline: "Sửa bếp từ & thiết bị bếp tại nhà Hà Nội",
+  url: "https://suabeptuquangnga.com",
   email: "",
-  googleVerify: "LW01kF7VGaP288o8JtfWZGAlJiOAFRMDfZ07BOEsJSY"   // mã xác minh Google Search Console
+  googleVerify: "LW01kF7VGaP288o8JtfWZGAlJiOAFRMDfZ07BOEsJSY",
+  // Nut Zalo/Goi tren Deploy Preview chi la xem thu; build production chan neu con so lieu nhap
+  context: process.env.CONTEXT || "local",
 };

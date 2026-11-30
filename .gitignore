@@ -5,3 +5,6 @@ _site/
 *.pdf
 _taileu_src.txt
 screenshots/
+src/_includes/generated/
+.cache/
+anh_thuc_te/

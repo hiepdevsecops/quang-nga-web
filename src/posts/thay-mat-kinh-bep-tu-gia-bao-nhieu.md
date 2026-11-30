@@ -10,7 +10,7 @@ seo:
     - "giá thay mặt kính bếp từ"
     - "vỡ mặt kính bếp từ"
     - "sửa bếp từ"
-cover: "/uploads/cover-ve-sinh.svg"
+cover: "/uploads/thuc-te/nhac-mat-kinh-bep-tu.jpg"
 video: ""
 ---
 
