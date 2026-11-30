@@ -1,0 +1,15 @@
+{
+  "nhap": true,
+  "ghiChu": "Giá tham khảo đã gồm công sửa. Giá chốt sau khi thợ kiểm tra và báo trước — khách đồng ý mới làm.",
+  "hangMuc": [
+    { "id": "kiemtra", "ten": "Kiểm tra, chẩn đoán tại nhà", "gia": "0đ nếu sửa · 100.000đ nếu không sửa", "moTa": "Thợ đo kiểm bằng đồng hồ, báo đúng bệnh" },
+    { "id": "phim", "ten": "Xử lý phím cảm ứng, ẩm mạch", "gia": "250.000 – 500.000đ", "moTa": "Bếp tự bật/tắt, liệt phím, nhấp nháy" },
+    { "id": "quat", "ten": "Thay quạt tản nhiệt", "gia": "300.000 – 700.000đ", "moTa": "Bếp kêu to, nóng máy, tự ngắt" },
+    { "id": "cambien", "ten": "Thay cảm biến nhiệt", "gia": "300.000 – 450.000đ", "moTa": "Báo lỗi nhiệt, tự ngắt khi đun" },
+    { "id": "igbt", "ten": "Thay sò công suất (IGBT)", "gia": "400.000 – 1.100.000đ", "moTa": "Nhảy aptomat, không nhận nồi, đun yếu" },
+    { "id": "bonguon", "ten": "Sửa bo nguồn / bo công suất", "gia": "450.000 – 1.200.000đ", "moTa": "Không lên nguồn, chết một vùng nấu" },
+    { "id": "bodieukhien", "ten": "Sửa bo điều khiển / bo cảm ứng", "gia": "500.000 – 800.000đ", "moTa": "Mất hiển thị, lỗi giao tiếp bo" },
+    { "id": "mamtu", "ten": "Thay mâm từ (cuộn dây)", "gia": "600.000 – 1.500.000đ", "moTa": "Một vùng không nóng, kêu rè rè" },
+    { "id": "kinh", "ten": "Thay mặt kính", "gia": "1.000.000 – 3.500.000đ", "moTa": "Tùy loại kính (Kanger, EuroKera, Schott Ceran) và số vùng nấu" }
+  ]
+}

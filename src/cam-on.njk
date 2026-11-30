@@ -1,0 +1,16 @@
+---
+layout: base.njk
+title: "Đã nhận yêu cầu"
+permalink: "/cam-on/index.html"
+eleventyExcludeFromCollections: true
+noindex: true
+---
+<section class="mx-auto max-w-xl px-4 py-16 text-center">
+  <div class="mx-auto grid place-items-center size-16 rounded-full bg-green-100 text-call">
+    <svg class="size-8" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" aria-hidden="true"><path d="M5 12l5 5L20 7"/></svg>
+  </div>
+  <h1 class="mt-5 text-3xl font-extrabold text-gray-900">Đã nhận yêu cầu của bạn</h1>
+  <p class="mt-3 text-gray-600">Thợ Quang Nga sẽ gọi lại sớm để xác nhận lịch. Cần gấp, gọi ngay:</p>
+  <a href="tel:{{ lienhe.phone1 | telLink }}" data-call class="mt-5 inline-flex rounded-xl bg-call text-white font-extrabold text-lg px-6 py-3.5">Gọi {{ lienhe.phone1 }}</a>
+  <p class="mt-6"><a href="/" class="font-bold text-brand-600 hover:underline">← Về trang chủ</a></p>
+</section>
