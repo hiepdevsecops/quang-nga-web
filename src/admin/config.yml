@@ -73,10 +73,10 @@ collections:
 
       - name: "kinhdoanh"
         label: "Cam kết, phí kiểm tra, bảo hành"
-        file: "src/_data/kinhdoanh.json"
+        file: "src/_data/goc/kinhdoanh.json"
         description: "Hiện ở đầu trang, quy trình, câu hỏi thường gặp, chân trang"
         fields:
-          - { label: "Còn là SỐ NHÁP?", name: "nhap", widget: "boolean", default: true, hint: "Bỏ tick khi đã điền số thật. Còn tick thì web chính thức KHÔNG cập nhật được (chỉ bản xem trước)." }
+          - { label: "Còn là SỐ NHÁP?", name: "nhap", widget: "boolean", default: true, hint: "Còn tick: web chính thức ẨN phí kiểm tra, thời gian có mặt, số tháng bảo hành, giờ làm (thay bằng câu chung). Điền số thật rồi bỏ tick để hiện." }
           - { label: "Phí kiểm tra (câu đầy đủ)", name: "phiKiemTra", widget: "string", hint: "VD: Miễn phí kiểm tra nếu đồng ý sửa · không sửa thu 100.000đ phí đi lại" }
           - { label: "Phí kiểm tra (ngắn, hiện ở đầu trang)", name: "phiKiemTraNgan", widget: "string", hint: "VD: miễn phí nếu sửa" }
           - { label: "Thời gian có mặt", name: "thoiGianCoMat", widget: "string", hint: "VD: 30–60 phút" }
@@ -90,10 +90,10 @@ collections:
 
       - name: "banggia"
         label: "Bảng giá tham khảo"
-        file: "src/_data/banggia.json"
+        file: "src/_data/goc/banggia.json"
         description: "Bảng giá ở trang chủ và giá hiện trong công cụ Tra lỗi. KHÔNG đổi ô Mã (id) — công cụ tra lỗi dùng mã này."
         fields:
-          - { label: "Còn là SỐ NHÁP?", name: "nhap", widget: "boolean", default: true, hint: "Bỏ tick khi đã điền giá thật." }
+          - { label: "Còn là SỐ NHÁP?", name: "nhap", widget: "boolean", default: true, hint: "Còn tick: web chính thức ẨN toàn bộ giá. Điền giá thật rồi bỏ tick để hiện." }
           - { label: "Ghi chú dưới bảng giá", name: "ghiChu", widget: "text" }
           - label: "Hạng mục"
             name: "hangMuc"

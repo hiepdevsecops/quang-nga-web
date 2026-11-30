@@ -39,8 +39,8 @@
   ],
   "address": { "@type": "PostalAddress", "addressLocality": "Hà Nội", "addressCountry": "VN" },
   "areaServed": { "@type": "City", "name": "Hà Nội" },
-  "priceRange": "100.000đ – 3.500.000đ",
-  "openingHoursSpecification": { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "{{ kinhdoanh.gioMo }}", "closes": "{{ kinhdoanh.gioDong }}" },
+  {% if not banggia.anSo %}"priceRange": "100.000đ – 3.500.000đ",{% endif %}
+  {% if kinhdoanh.gioMo %}"openingHoursSpecification": { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "{{ kinhdoanh.gioMo }}", "closes": "{{ kinhdoanh.gioDong }}" },{% endif %}
   "knowsAbout": ["Sửa bếp từ", "Thay mặt kính bếp từ", "Sửa bếp hồng ngoại", "Sửa máy rửa bát", "Sửa máy hút mùi", "Sửa lò nướng", "Sửa lò vi sóng"]
 }
 </script>
@@ -83,7 +83,7 @@
 
     <nav class="hidden lg:flex items-center gap-5 ml-6 text-[15px] font-semibold text-gray-700" aria-label="Menu chính">
       <a href="/#tra-loi" class="hover:text-brand-600">Tra lỗi &amp; giá</a>
-      <a href="/#bang-gia" class="hover:text-brand-600">Bảng giá</a>
+      <a href="/#bang-gia" class="hover:text-brand-600">{{ "Hạng mục sửa" if banggia.anSo else "Bảng giá" }}</a>
       <a href="/#quy-trinh" class="hover:text-brand-600">Quy trình</a>
       <a href="/blog/" class="hover:text-brand-600">Bài viết</a>
       <a href="/#lien-he" class="hover:text-brand-600">Liên hệ</a>
@@ -130,8 +130,8 @@
     </div>
     <nav class="text-sm space-y-1.5" aria-label="Menu chân trang">
       <p class="text-white font-bold">Xem nhanh</p>
-      <a class="block hover:text-white" href="/#tra-loi">Tra lỗi &amp; dự toán chi phí</a>
-      <a class="block hover:text-white" href="/#bang-gia">Bảng giá tham khảo</a>
+      <a class="block hover:text-white" href="/#tra-loi">Tra lỗi{% if not banggia.anSo %} &amp; dự toán chi phí{% endif %}</a>
+      <a class="block hover:text-white" href="/#bang-gia">{{ "Hạng mục sửa chữa" if banggia.anSo else "Bảng giá tham khảo" }}</a>
       <a class="block hover:text-white" href="/#quy-trinh">Quy trình &amp; cam kết</a>
       <a class="block hover:text-white" href="/#cau-hoi">Câu hỏi thường gặp</a>
       <a class="block hover:text-white" href="/blog/">Bài viết &amp; mẹo hay</a>
@@ -147,8 +147,8 @@
   <nav class="absolute right-0 top-0 h-full w-72 max-w-[85vw] bg-white shadow-xl p-5 flex flex-col gap-1 text-base font-semibold text-gray-800">
     <button type="button" class="self-end grid place-items-center size-10 rounded-lg border border-gray-300 mb-2" data-menu-close aria-label="Đóng menu">✕</button>
     <a href="/" class="py-3 border-b border-gray-100">Trang chủ</a>
-    <a href="/#tra-loi" class="py-3 border-b border-gray-100">Tra lỗi &amp; dự toán giá</a>
-    <a href="/#bang-gia" class="py-3 border-b border-gray-100">Bảng giá tham khảo</a>
+    <a href="/#tra-loi" class="py-3 border-b border-gray-100">Tra lỗi{% if not banggia.anSo %} &amp; dự toán giá{% endif %}</a>
+    <a href="/#bang-gia" class="py-3 border-b border-gray-100">{{ "Hạng mục sửa chữa" if banggia.anSo else "Bảng giá tham khảo" }}</a>
     <a href="/#quy-trinh" class="py-3 border-b border-gray-100">Quy trình &amp; cam kết</a>
     <a href="/#cau-hoi" class="py-3 border-b border-gray-100">Câu hỏi thường gặp</a>
     <a href="/blog/" class="py-3 border-b border-gray-100">Bài viết</a>

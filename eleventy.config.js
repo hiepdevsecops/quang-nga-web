@@ -29,20 +29,7 @@ export default function (eleventyConfig) {
     },
   });
 
-  // Chan production build khi con so lieu nhap (chi cho phep o Deploy Preview / may local)
-  eleventyConfig.on("eleventy.before", async () => {
-    const ctx = process.env.CONTEXT; // Netlify: production | deploy-preview | branch-deploy
-    if (ctx !== "production") return;
-    const fs = await import("node:fs");
-    const nhap = ["src/_data/kinhdoanh.json", "src/_data/banggia.json"].filter(
-      (f) => JSON.parse(fs.readFileSync(f, "utf8")).nhap === true
-    );
-    if (nhap.length) {
-      throw new Error(
-        `Khong deploy production: ${nhap.join(", ")} van dang "nhap": true. Dien so lieu that roi doi thanh false.`
-      );
-    }
-  });
+  // So nhap: src/_data/kinhdoanh.js, banggia.js tu an so khi build PROD (CONTEXT=production)
 
   // dd/mm/yyyy
   eleventyConfig.addFilter("dateVi", (value) => {

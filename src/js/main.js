@@ -152,7 +152,7 @@
     prices.replaceChildren();
     (item.hangMuc || []).forEach(function (id) {
       var m = giaById[id];
-      if (!m) return;
+      if (!m || !m.gia) return;
       var e = document.createElement("li");
       e.className = "flex flex-col sm:flex-row sm:justify-between gap-0.5 sm:gap-3 py-1 border-b border-gray-100 last:border-0";
       var a = document.createElement("span"); a.textContent = m.ten;

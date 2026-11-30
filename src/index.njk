@@ -10,7 +10,7 @@ title: false
   <div class="mx-auto max-w-6xl px-4 pt-8 pb-10 lg:pt-14 lg:pb-16 grid lg:grid-cols-[1.15fr_.85fr] gap-10 items-center">
     <div>
       <p class="inline-flex items-center gap-2 rounded-full bg-white border border-brand-100 px-3 py-1 text-sm font-semibold text-brand-700">
-        <span class="size-2 rounded-full bg-call"></span> Thợ có mặt sau {{ kinhdoanh.thoiGianCoMat }} tại Hà Nội
+        <span class="size-2 rounded-full bg-call"></span> {% if kinhdoanh.thoiGianCoMat %}Thợ có mặt sau {{ kinhdoanh.thoiGianCoMat }} tại Hà Nội{% else %}Thợ đến tận nhà tại Hà Nội{% endif %}
       </p>
       <h1 class="mt-4 text-[28px] leading-tight sm:text-4xl lg:text-5xl font-extrabold text-gray-900">
         Sửa bếp từ &amp; thiết bị bếp <span class="text-brand-600">tại nhà Hà Nội</span>
@@ -54,8 +54,8 @@ title: false
 {# ============ CONG CU TRA LOI ============ #}
 <section id="tra-loi" class="py-12 lg:py-16">
   <div class="mx-auto max-w-4xl px-4">
-    <h2 class="text-2xl sm:text-3xl font-extrabold text-gray-900">Tra lỗi &amp; dự toán chi phí trong 30 giây</h2>
-    <p class="mt-2 text-gray-600">Chọn hãng bếp và lỗi đang gặp — xem ngay nguyên nhân thường gặp, mức độ khẩn cấp và khoảng giá sửa.</p>
+    <h2 class="text-2xl sm:text-3xl font-extrabold text-gray-900">Tra lỗi{% if not banggia.anSo %} &amp; dự toán chi phí{% endif %} trong 30 giây</h2>
+    <p class="mt-2 text-gray-600">Chọn hãng bếp và lỗi đang gặp — xem ngay nguyên nhân thường gặp, mức độ khẩn cấp{% if not banggia.anSo %} và khoảng giá sửa{% endif %}.</p>
 
     <div class="mt-6 rounded-2xl border border-gray-200 bg-white shadow-sm p-4 sm:p-6" data-tool>
       <fieldset>
@@ -118,7 +118,7 @@ title: false
 {# ============ BANG GIA ============ #}
 <section id="bang-gia" class="py-12 lg:py-16 bg-gray-50">
   <div class="mx-auto max-w-4xl px-4">
-    <h2 class="text-2xl sm:text-3xl font-extrabold text-gray-900">Bảng giá sửa bếp từ tham khảo{{ nhapBadge | safe }}</h2>
+    <h2 class="text-2xl sm:text-3xl font-extrabold text-gray-900">{% if banggia.anSo %}Các hạng mục sửa bếp từ{% else %}Bảng giá sửa bếp từ tham khảo{{ nhapBadge | safe }}{% endif %}</h2>
     <p class="mt-2 text-gray-600">{{ banggia.ghiChu }}</p>
     <div class="mt-6 overflow-hidden rounded-2xl border border-gray-200 bg-white divide-y divide-gray-100">
       {% for m in banggia.hangMuc %}
@@ -127,11 +127,11 @@ title: false
           <p class="font-bold text-gray-900">{{ m.ten }}</p>
           <p class="text-sm text-gray-500">{{ m.moTa }}</p>
         </div>
-        <p class="font-extrabold text-accent-600 sm:text-right">{{ m.gia }}</p>
+        {% if m.gia %}<p class="font-extrabold text-accent-600 sm:text-right">{{ m.gia }}</p>{% endif %}
       </div>
       {% endfor %}
     </div>
-    <p class="mt-4 text-sm text-gray-600">Máy rửa bát, hút mùi, lò nướng, lò vi sóng: gọi hoặc gửi ảnh qua Zalo để được báo giá theo bệnh.</p>
+    <p class="mt-4 text-sm text-gray-600">{% if banggia.anSo %}Gọi hoặc gửi ảnh lỗi qua Zalo để được báo giá sơ bộ theo đúng bệnh.{% else %}Máy rửa bát, hút mùi, lò nướng, lò vi sóng: gọi hoặc gửi ảnh qua Zalo để được báo giá theo bệnh.{% endif %}</p>
   </div>
 </section>
 
@@ -153,7 +153,7 @@ title: false
       {% endfor %}
       <a href="{{ zaloUrl }}" target="_blank" rel="noopener" data-zalo class="col-span-2 flex flex-col justify-center rounded-xl bg-brand-600 text-white p-5 sm:p-6 hover:bg-brand-700">
         <p class="text-xl font-extrabold">Chụp ảnh bếp đang lỗi, gửi qua Zalo</p>
-        <p class="mt-1 text-brand-100">Thợ xem ảnh mã lỗi, báo sơ bộ bệnh và khoảng giá trước khi đến — miễn phí.</p>
+        <p class="mt-1 text-brand-100">Thợ xem ảnh mã lỗi, báo sơ bộ bệnh{% if not banggia.anSo %} và khoảng giá{% endif %} trước khi đến.</p>
         <span class="mt-3 inline-flex self-start rounded-lg bg-white text-zalo font-bold px-4 py-2">Mở Zalo {{ lienhe.zalo }}</span>
       </a>
     </div>
@@ -186,7 +186,7 @@ title: false
         ["Báo giá trước khi làm", "Giá chốt trước khi sửa, không phát sinh nếu không báo và được anh/chị đồng ý."],
         ["Rõ nguồn gốc linh kiện", kinhdoanh.linhKien + "."],
         ["Sửa tại nhà là chính", kinhdoanh.suaTaiNha + "."],
-        ["Bảo hành có phiếu", "Phiếu ghi hạng mục, ngày sửa, thời hạn " + kinhdoanh.baoHanh + " và số điện thoại liên hệ."]
+        ["Bảo hành có phiếu", "Phiếu ghi rõ hạng mục, ngày sửa, thời hạn bảo hành và số điện thoại liên hệ."]
       ] %}
       {% for c in camket %}
       <div class="flex gap-3 sm:block rounded-2xl border border-brand-100 bg-white p-4 sm:p-5">
@@ -251,7 +251,7 @@ title: false
   <div class="mx-auto max-w-3xl px-4">
     <h2 class="text-2xl sm:text-3xl font-extrabold text-gray-900">Câu hỏi thường gặp</h2>
     <div class="mt-6 space-y-3">
-      {% for f in faq.items %}
+      {% for f in faq.items %}{% if not (kinhdoanh.anSo and "thoiGianCoMat" in f.dap) %}
       <details class="group rounded-xl border border-gray-200 bg-white px-4 py-3" {% if loop.first %}open{% endif %}>
         <summary class="flex items-center justify-between gap-3 font-bold text-gray-900">
           {{ f.hoi }}
@@ -259,7 +259,7 @@ title: false
         </summary>
         <p class="mt-2 text-gray-700">{{ f.dap | fill(kinhdoanh) }}</p>
       </details>
-      {% endfor %}
+      {% endif %}{% endfor %}
     </div>
   </div>
   <script type="application/ld+json">
@@ -267,7 +267,8 @@ title: false
     "@context": "https://schema.org",
     "@type": "FAQPage",
     "mainEntity": [
-      {%- for f in faq.items %}
+      {%- set dsFaq = [] %}{% for f in faq.items %}{% if not (kinhdoanh.anSo and "thoiGianCoMat" in f.dap) %}{% set dsFaq = (dsFaq.push(f), dsFaq) %}{% endif %}{% endfor %}
+      {%- for f in dsFaq %}
       { "@type": "Question", "name": {{ f.hoi | dump | safe }}, "acceptedAnswer": { "@type": "Answer", "text": {{ f.dap | fill(kinhdoanh) | dump | safe }} } }{% if not loop.last %},{% endif %}
       {%- endfor %}
     ]
