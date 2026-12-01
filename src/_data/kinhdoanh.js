@@ -15,8 +15,5 @@ export default function () {
     thoiGianCoMat: "",
     baoHanh: "có thời hạn rõ ràng",
     khuVuc: "Hà Nội",
-    gioLamViec: "Hỗ trợ 24/7 qua điện thoại, Zalo – thợ đến theo lịch hẹn",
-    gioMo: "",
-    gioDong: "",
   };
 }

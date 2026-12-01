@@ -1,3 +1,6 @@
+# Ten mien cu cua Netlify -> ten mien chinh
+https://suachuaquangnga.netlify.app/*  https://suabeptuquangnga.com/:splat  301!
+
 # Netlify redirects — giu SEO cho URL cu
 # Ban nhap HTML cu (truoc khi dung Eleventy)
 /blog.html        /blog/   301
