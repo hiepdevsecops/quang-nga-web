@@ -24,7 +24,7 @@ cauHoi:
 **Faster** là thương hiệu bếp từ phổ biến trong các căn hộ ở Hà Nội. Bài này tổng hợp những lỗi thợ Quang Nga hay gặp trên bếp từ nói chung và cách kiểm tra áp dụng cho bếp Faster, giúp anh/chị biết khi nào tự xử lý được và khi nào cần gọi thợ.
 
 <figure>
-  <img src="/uploads/thuc-te/bep-tu-faster-tai-nha-khach.jpg" alt="Bếp từ đôi Faster lắp âm trên mặt đá tủ bếp tại nhà khách">
+  <img src="/uploads/thuc-te/bep-tu-faster-tai-nha-khach.jpg" alt="Bếp từ đôi Faster lắp âm trên mặt đá tủ bếp tại nhà khách" sizes="(min-width: 768px) 360px, 100vw">
   <figcaption>Bếp từ đôi Faster lắp âm trên mặt đá, tại nhà khách hàng.</figcaption>
 </figure>
 
@@ -54,12 +54,12 @@ Mã lỗi hiển thị trên bếp Faster **khác nhau theo từng model**. Các
 4. **Lắp lại, đun thử** từng vùng nấu, rồi viết phiếu bảo hành.
 
 <figure>
-  <img src="/uploads/thuc-te/do-kiem-mam-tu-bo-mach.jpg" alt="Thợ đo kiểm mâm từ và bo mạch bếp từ bằng đồng hồ ngay tại bếp nhà khách">
+  <img src="/uploads/thuc-te/do-kiem-mam-tu-bo-mach.jpg" alt="Thợ đo kiểm mâm từ và bo mạch bếp từ bằng đồng hồ ngay tại bếp nhà khách" sizes="(min-width: 768px) 360px, 100vw">
   <figcaption>Đo kiểm mâm từ và bo mạch bằng đồng hồ ngay tại bếp nhà khách.</figcaption>
 </figure>
 
 <figure>
-  <img src="/uploads/thuc-te/bep-tu-faster-dun-thu.jpg" alt="Bếp từ Faster đang đun nồi inox tại nhà khách">
+  <img src="/uploads/thuc-te/bep-tu-faster-dun-thu.jpg" alt="Bếp từ Faster đang đun nồi inox tại nhà khách" sizes="(min-width: 768px) 360px, 100vw">
   <figcaption>Bếp từ Faster hoạt động bình thường với nồi inox.</figcaption>
 </figure>
 

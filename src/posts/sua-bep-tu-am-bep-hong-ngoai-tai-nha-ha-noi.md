@@ -34,12 +34,12 @@ Bếp âm (lắp chìm trong mặt đá) hỏng, nhiều gia đình ngại gọi
 Đồ trong tủ, lò vi sóng hay ngăn kéo bên dưới **giữ nguyên tại chỗ**.
 
 <figure>
-  <img src="/uploads/thuc-te/nhac-mat-kinh-bep-tu.jpg" alt="Nhấc bếp từ âm lên khỏi lỗ khoét mặt đá để kiểm tra, lò vi sóng bên dưới giữ nguyên">
+  <img src="/uploads/thuc-te/nhac-mat-kinh-bep-tu.jpg" alt="Nhấc bếp từ âm lên khỏi lỗ khoét mặt đá để kiểm tra, lò vi sóng bên dưới giữ nguyên" sizes="(min-width: 768px) 360px, 100vw">
   <figcaption>Nhấc bếp từ âm lên khỏi lỗ khoét mặt đá để kiểm tra — khoang lò vi sóng bên dưới giữ nguyên.</figcaption>
 </figure>
 
 <figure>
-  <img src="/uploads/thuc-te/mat-kinh-mam-tu-bo-dieu-khien-tren-mat-da.jpg" alt="Mặt kính, hai mâm từ và bo điều khiển bếp từ âm đặt trên mặt đá để đo kiểm">
+  <img src="/uploads/thuc-te/mat-kinh-mam-tu-bo-dieu-khien-tren-mat-da.jpg" alt="Mặt kính, hai mâm từ và bo điều khiển bếp từ âm đặt trên mặt đá để đo kiểm" sizes="(min-width: 768px) 360px, 100vw">
   <figcaption>Mặt kính, hai mâm từ và bo điều khiển được đặt gọn ngay trên mặt đá để đo kiểm.</figcaption>
 </figure>
 
@@ -50,12 +50,12 @@ Bếp âm (lắp chìm trong mặt đá) hỏng, nhiều gia đình ngại gọi
 Nhiều bếp âm 3–4 vùng là **bếp kết hợp**: có vùng nấu từ và vùng hồng ngoại (mâm nhiệt đỏ rực khi nóng). Hai loại vùng nấu hoạt động khác nhau nên hay gặp bệnh khác nhau.
 
 <figure>
-  <img src="/uploads/thuc-te/bep-am-4-vung-tren-mat-da.jpg" alt="Bếp âm 4 vùng nấu lắp trên mặt đá trước khi tháo kiểm tra">
+  <img src="/uploads/thuc-te/bep-am-4-vung-tren-mat-da.jpg" alt="Bếp âm 4 vùng nấu lắp trên mặt đá trước khi tháo kiểm tra" sizes="(min-width: 768px) 360px, 100vw">
   <figcaption>Bếp âm 4 vùng nấu trên mặt đá, trước khi tháo kiểm tra.</figcaption>
 </figure>
 
 <figure>
-  <img src="/uploads/thuc-te/bep-4-vung-mam-hong-ngoai-va-bo-mach.jpg" alt="Bếp 4 vùng sau khi nhấc mặt kính: hai mâm nhiệt hồng ngoại bên trái, bo mạch bên phải">
+  <img src="/uploads/thuc-te/bep-4-vung-mam-hong-ngoai-va-bo-mach.jpg" alt="Bếp 4 vùng sau khi nhấc mặt kính: hai mâm nhiệt hồng ngoại bên trái, bo mạch bên phải" sizes="(min-width: 768px) 360px, 100vw">
   <figcaption>Bếp 4 vùng sau khi nhấc mặt kính: bên trái là hai mâm nhiệt hồng ngoại, bên phải là cụm bo mạch.</figcaption>
 </figure>
 
@@ -83,7 +83,7 @@ Quy trình của Quang Nga:
 4. Viết **phiếu bảo hành** cho phần đã sửa.
 
 <figure>
-  <img src="/uploads/thuc-te/chay-thu-sau-khi-sua.jpg" alt="Đặt nồi đun thử trên bếp từ âm sau khi sửa, trước khi bàn giao">
+  <img src="/uploads/thuc-te/chay-thu-sau-khi-sua.jpg" alt="Đặt nồi đun thử trên bếp từ âm sau khi sửa, trước khi bàn giao" sizes="(min-width: 768px) 360px, 100vw">
   <figcaption>Đặt nồi đun thử trên bếp từ âm sau khi sửa, trước khi bàn giao.</figcaption>
 </figure>
 

@@ -6,7 +6,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{ pageTitle }}</title>
+<title>{{ pageTitle | safe }}</title>
 <meta name="description" content="{{ pageDesc }}">
 {% if site.googleVerify %}<meta name="google-site-verification" content="{{ site.googleVerify }}">{% endif %}
 {% if noindex or (site.context != "production" and site.context != "local") %}<meta name="robots" content="noindex">{% endif %}
@@ -15,7 +15,7 @@
 <meta property="og:type" content="{{ 'article' if layout == 'post.njk' else 'website' }}">
 <meta property="og:locale" content="vi_VN">
 <meta property="og:site_name" content="{{ site.name }}">
-<meta property="og:title" content="{{ pageTitle }}">
+<meta property="og:title" content="{{ pageTitle | safe }}">
 <meta property="og:description" content="{{ pageDesc }}">
 <meta property="og:url" content="{{ site.url }}{{ page.url }}">
 {% if cover %}<meta property="og:image" content="{{ site.url }}{{ cover }}">{% else %}<meta property="og:image" content="{{ site.url }}/uploads/thuc-te/thao-bep-tu-doi-do-kiem-tai-nha.jpg">{% endif %}

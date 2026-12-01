@@ -15,11 +15,11 @@ Các mã lỗi này thường liên quan đến cảm biến, quá nhiệt hoặ
 
 ## 2. Không nhận nồi
 
-Bếp không nóng dù đã đặt nồi đúng loại — có thể do mâm từ hoặc bo mạch.
+Bếp không nóng dù đã đặt nồi đúng loại — có thể do mâm từ hoặc bo mạch. Chi tiết: [bếp từ không nhận nồi](/bai-viet/bep-tu-khong-nhan-noi/) · [bếp từ đun không nóng, nóng yếu](/bai-viet/bep-tu-dun-khong-nong-nong-yeu/).
 
 ## 3. Nóng chậm, lửa yếu
 
-Hiệu suất giảm rõ rệt là dấu hiệu sò công suất hoặc linh kiện bên trong đang xuống cấp.
+Hiệu suất giảm rõ rệt là dấu hiệu sò công suất hoặc linh kiện bên trong đang xuống cấp. Xem cách phân biệt nguyên nhân: [bếp từ nóng yếu, lâu sôi](/bai-viet/bep-tu-dun-khong-nong-nong-yeu/).
 
 ## 4. Quạt kêu to bất thường
 
@@ -27,6 +27,6 @@ Quạt tản nhiệt bám bụi hoặc hỏng bạc đạn khiến bếp ồn v�
 
 ## 5. Tự ngắt giữa chừng
 
-Bếp đang nấu bỗng tắt — thường do quá nhiệt hoặc lỗi nguồn, cần kiểm tra sớm.
+Bếp đang nấu bỗng tắt — thường do quá nhiệt hoặc lỗi nguồn, cần kiểm tra sớm. Nếu bếp tắt hẳn không bật lại được, xem [bếp từ không lên nguồn](/bai-viet/bep-tu-mat-nguon-bat-khong-len/); nếu kèm nhảy aptomat, xem [bếp từ nhảy aptomat, chập công suất](/bai-viet/bep-tu-nhay-aptomat-chap-cong-suat/).
 
-> Khi gặp các hiện tượng trên, hãy liên hệ trung tâm để được kiểm tra và báo giá trước khi sửa.
+> Khi gặp các hiện tượng trên, hãy liên hệ Quang Nga để được kiểm tra và báo giá trước khi sửa. Có thể tra nhanh lỗi bằng [công cụ tra lỗi](/#tra-loi).

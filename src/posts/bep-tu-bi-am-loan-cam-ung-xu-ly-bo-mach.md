@@ -43,7 +43,7 @@ Nếu bếp nhà bạn đang báo mã lỗi, có thể tra nhanh ý nghĩa và m
 Nước canh trào chảy theo **khe viền mặt kính**, hoặc quạt tản nhiệt hút hơi ẩm từ **khoang tủ bếp ẩm** bên dưới. Nước đọng lâu làm ô-xy hóa chân linh kiện, lâu dần gây chập.
 
 <figure>
-  <img src="/uploads/thuc-te/bo-mach-nguon-ro-le-tu-loc.jpg" alt="Cận cảnh bo mạch nguồn bếp từ với rơ-le, tụ lọc, cầu chì và dây nguồn">
+  <img src="/uploads/thuc-te/bo-mach-nguon-ro-le-tu-loc.jpg" alt="Cận cảnh bo mạch nguồn bếp từ với rơ-le, tụ lọc, cầu chì và dây nguồn" sizes="(min-width: 768px) 360px, 100vw">
   <figcaption>Cận cảnh bo mạch nguồn: rơ-le, tụ lọc, cầu chì và dây nối — những chi tiết dễ bị ảnh hưởng khi ẩm.</figcaption>
 </figure>
 
@@ -64,12 +64,12 @@ Nếu sau các bước trên bếp vẫn lỗi, nhảy aptomat hoặc không lê
 Thợ nhấc bếp ra, mở mặt kính để quan sát dấu vết nước, vết ô-xy hóa, linh kiện cháy. Sau đó đo kiểm cầu chì, tụ lọc, mạch nguồn và mạch công suất bằng đồng hồ.
 
 <figure>
-  <img src="/uploads/thuc-te/mo-kinh-kiem-tra-bo-cong-suat.jpg" alt="Thợ mở mặt kính bếp từ âm kiểm tra cụm bo mạch trong khay nhựa">
+  <img src="/uploads/thuc-te/mo-kinh-kiem-tra-bo-cong-suat.jpg" alt="Thợ mở mặt kính bếp từ âm kiểm tra cụm bo mạch trong khay nhựa" sizes="(min-width: 768px) 360px, 100vw">
   <figcaption>Mở mặt kính, kiểm tra cụm bo mạch nằm trong khay nhựa của bếp từ âm.</figcaption>
 </figure>
 
 <figure>
-  <img src="/uploads/thuc-te/kiem-tra-linh-kien-bo-mach.jpg" alt="Kiểm tra chi tiết linh kiện công suất, tụ điện và dây nối trên bo mạch bếp từ">
+  <img src="/uploads/thuc-te/kiem-tra-linh-kien-bo-mach.jpg" alt="Kiểm tra chi tiết linh kiện công suất, tụ điện và dây nối trên bo mạch bếp từ" sizes="(min-width: 768px) 360px, 100vw">
   <figcaption>Kiểm tra từng linh kiện công suất, tụ điện và dây nối trên bo mạch.</figcaption>
 </figure>
 
@@ -78,12 +78,12 @@ Thợ nhấc bếp ra, mở mặt kính để quan sát dấu vết nước, v�
 Với bo bị ẩm nhẹ, chưa cháy: vệ sinh vết bẩn, làm khô bằng khí nóng ở nhiệt độ vừa phải, kiểm tra lại cách điện. Linh kiện đã chập hoặc ô-xy hóa nặng thì **báo giá thay trước, anh/chị đồng ý mới làm**. Quạt tản nhiệt và khe gió cũng được vệ sinh luôn để bếp thoát nhiệt tốt hơn.
 
 <figure>
-  <img src="/uploads/thuc-te/than-bep-va-quat-tan-nhiet.jpg" alt="Thân bếp từ và hai quạt tản nhiệt tháo rời đặt trên bàn để vệ sinh kiểm tra">
+  <img src="/uploads/thuc-te/than-bep-va-quat-tan-nhiet.jpg" alt="Thân bếp từ và hai quạt tản nhiệt tháo rời đặt trên bàn để vệ sinh kiểm tra" sizes="(min-width: 768px) 360px, 100vw">
   <figcaption>Thân bếp và hai quạt tản nhiệt được tháo rời để vệ sinh, kiểm tra tổng thể.</figcaption>
 </figure>
 
 <figure>
-  <img src="/uploads/thuc-te/tho-xu-ly-bo-mach-bep-tu.jpg" alt="Thợ xử lý bo mạch bếp từ âm đã tháo rời bằng máy thổi khí nóng">
+  <img src="/uploads/thuc-te/tho-xu-ly-bo-mach-bep-tu.jpg" alt="Thợ xử lý bo mạch bếp từ âm đã tháo rời bằng máy thổi khí nóng" sizes="(min-width: 768px) 360px, 100vw">
   <figcaption>Xử lý bo mạch đã tháo rời bằng máy thổi khí nóng.</figcaption>
 </figure>
 
