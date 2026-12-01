@@ -1,32 +1,48 @@
 {
   "items": [
     {
+      "file": "/uploads/thuc-te/do-kiem-bo-mach-tai-xuong.jpg",
+      "chuThich": "Đo kiểm bo mạch bếp từ trên bàn làm việc tại xưởng"
+    },
+    {
       "file": "/uploads/thuc-te/mo-kinh-kiem-tra-bo-cong-suat.jpg",
       "chuThich": "Mở mặt kính kiểm tra bo công suất bếp từ âm"
+    },
+    {
+      "file": "/uploads/thuc-te/bep-tu-4-vung-mo-tai-cho.jpg",
+      "chuThich": "Mở bếp từ 4 vùng ngay trên mặt đá nhà khách"
     },
     {
       "file": "/uploads/thuc-te/kiem-tra-linh-kien-bo-mach.jpg",
       "chuThich": "Kiểm tra từng linh kiện trên bo mạch"
     },
     {
-      "file": "/uploads/thuc-te/do-kiem-mam-tu-bo-mach.jpg",
-      "chuThich": "Đo kiểm mâm từ và bo mạch ngay tại bếp"
-    },
-    {
-      "file": "/uploads/thuc-te/thao-bep-tu-kiem-tra-mam-tu.jpg",
-      "chuThich": "Tháo bếp kiểm tra mâm từ, bo điều khiển"
+      "file": "/uploads/thuc-te/dun-thu-tai-xuong.jpg",
+      "chuThich": "Đun thử có tải sau khi sửa, tại xưởng"
     },
     {
       "file": "/uploads/thuc-te/nhac-mat-kinh-bep-tu.jpg",
       "chuThich": "Nhấc bếp âm lên ngay trên mặt đá, không tháo tủ"
     },
     {
-      "file": "/uploads/thuc-te/chay-thu-sau-khi-sua.jpg",
-      "chuThich": "Chạy thử bếp sau khi sửa, trước khi bàn giao"
+      "file": "/uploads/thuc-te/bo-cong-suat-bep-tu-4-vung.jpg",
+      "chuThich": "Bo công suất bếp từ 4 vùng: tản nhiệt, quạt, tụ"
     },
     {
-      "file": "/uploads/bep_sua_chua.jfif",
-      "chuThich": "Tháo bếp từ đôi kiểm tra bo mạch ngay tại bếp nhà khách"
+      "file": "/uploads/thuc-te/do-kiem-mam-tu-bo-mach.jpg",
+      "chuThich": "Đo kiểm mâm từ và bo mạch ngay tại bếp"
+    },
+    {
+      "file": "/uploads/thuc-te/bep-3-vung-mo-mat-kinh-tai-nha.jpg",
+      "chuThich": "Mở bếp 3 vùng tại tủ bếp nhà khách"
+    },
+    {
+      "file": "/uploads/thuc-te/thao-bep-tu-kiem-tra-mam-tu.jpg",
+      "chuThich": "Tháo bếp kiểm tra mâm từ, bo điều khiển"
+    },
+    {
+      "file": "/uploads/thuc-te/chay-thu-sau-khi-sua.jpg",
+      "chuThich": "Chạy thử bếp sau khi sửa, trước khi bàn giao"
     }
   ]
 }
