@@ -41,6 +41,7 @@
   "areaServed": { "@type": "City", "name": "Hà Nội" },
   {% if not banggia.anSo %}"priceRange": "100.000đ – 3.500.000đ",{% endif %}
   {% if kinhdoanh.gioMo %}"openingHoursSpecification": { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "{{ kinhdoanh.gioMo }}", "closes": "{{ kinhdoanh.gioDong }}" },{% endif %}
+  {% if lienhe.facebook %}"sameAs": [{{ lienhe.facebook | dump | safe }}],{% endif %}
   "knowsAbout": ["Sửa bếp từ", "Thay mặt kính bếp từ", "Sửa bếp hồng ngoại", "Sửa máy rửa bát", "Sửa máy hút mùi", "Sửa lò nướng", "Sửa lò vi sóng"]
 }
 </script>
@@ -124,6 +125,7 @@
       <p class="text-white font-bold">Liên hệ</p>
       <p>Hotline: <a class="text-white font-semibold underline-offset-2 hover:underline" href="tel:{{ lienhe.phone1 | telLink }}" data-call>{{ lienhe.phone1 }}</a>{% if lienhe.phone2 %} · <a class="text-white font-semibold hover:underline" href="tel:{{ lienhe.phone2 | telLink }}" data-call>{{ lienhe.phone2 }}</a>{% endif %}</p>
       <p>Zalo: <a class="text-white font-semibold hover:underline" href="{{ zaloUrl }}" target="_blank" rel="noopener" data-zalo>{{ lienhe.zalo }}</a></p>
+      {% if lienhe.facebook %}<p>Facebook: <a class="text-white font-semibold hover:underline" href="{{ lienhe.facebook }}" target="_blank" rel="noopener">Fanpage Quang Nga</a></p>{% endif %}
       <p>Giờ làm việc: {{ kinhdoanh.gioLamViec }}</p>
       <p>Khu vực: {{ kinhdoanh.khuVuc }}</p>
       {% if lienhe.address %}<p>Địa chỉ: {{ lienhe.address }}</p>{% endif %}

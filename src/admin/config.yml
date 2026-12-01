@@ -66,6 +66,8 @@ collections:
           - { label: "Số điện thoại 1 (chính)", name: "phone1", widget: "string", hint: "Cứ gõ như bình thường, vd: 035 321 8558" }
           - { label: "Số điện thoại 2 (phụ)", name: "phone2", widget: "string", required: false }
           - { label: "Số Zalo", name: "zalo", widget: "string", required: false }
+          - { label: "Link Fanpage Facebook", name: "facebook", widget: "string", required: false, hint: "Dán nguyên link trang Facebook. Để trống thì web ẩn mục Facebook." }
+          - { label: "Số người theo dõi Fanpage", name: "facebookFollowers", widget: "string", required: false, hint: "VD: 4.300+ — cập nhật khi tăng. Để trống thì không hiện số." }
           - { label: "Địa chỉ", name: "address", widget: "string", required: false, hint: "Để trống nếu chưa muốn hiện" }
           - { label: "Khu vực phục vụ", name: "area", widget: "string", required: false }
           - { label: "Giờ làm việc / Hỗ trợ", name: "hours", widget: "string", required: false }
