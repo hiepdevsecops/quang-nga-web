@@ -1,5 +1,5 @@
 {%- set pageTitle -%}{% if seo.metaTitle %}{{ seo.metaTitle }}{% elif title %}{{ title }} | Sửa bếp Quang Nga{% else %}Sửa Bếp Từ Tại Nhà Hà Nội – Báo Giá Trước Khi Sửa | Quang Nga{% endif %}{%- endset -%}
-{%- set pageDesc = seo.metaDescription or description or excerpt or "Sửa bếp từ, bếp hồng ngoại, máy rửa bát, hút mùi, lò nướng tại nhà Hà Nội. Thợ kiểm tra tận nơi, báo giá trước – đồng ý mới sửa, bảo hành có phiếu. Gọi 035 321 8558." -%}
+{%- set pageDesc = seo.metaDescription or description or excerpt or "Sửa bếp từ châu Âu Bosch, Siemens, AEG, Miele và các hãng tại nhà Hà Nội. Thợ kiểm tra tận nơi, báo giá trước – đồng ý mới sửa, bảo hành có phiếu. Gọi 035 321 8558." -%}
 {%- set zaloUrl = "https://zalo.me/" + (lienhe.zalo | telLink) -%}
 <!DOCTYPE html>
 <html lang="vi">
@@ -37,7 +37,7 @@
     { "@type": "ContactPoint", "telephone": "{{ lienhe.phone1 | telIntl }}", "contactType": "customer service", "areaServed": "VN", "availableLanguage": "vi" }{% if lienhe.phone2 %},
     { "@type": "ContactPoint", "telephone": "{{ lienhe.phone2 | telIntl }}", "contactType": "customer service", "areaServed": "VN", "availableLanguage": "vi" }{% endif %}
   ],
-  "address": { "@type": "PostalAddress", "addressLocality": "Hà Nội", "addressCountry": "VN" },
+  "address": { "@type": "PostalAddress", {% if lienhe.address %}"streetAddress": {{ lienhe.address | replace(", Hà Nội", "") | dump | safe }}, {% endif %}"addressLocality": "Hà Nội", "addressCountry": "VN" },
   "areaServed": { "@type": "City", "name": "Hà Nội" },
   {% if not banggia.anSo %}"priceRange": "100.000đ – 3.500.000đ",{% endif %}
   {% if kinhdoanh.gioMo %}"openingHoursSpecification": { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"], "opens": "{{ kinhdoanh.gioMo }}", "closes": "{{ kinhdoanh.gioDong }}" },{% endif %}

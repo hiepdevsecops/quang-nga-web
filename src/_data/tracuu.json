@@ -7,6 +7,21 @@
       "bangMa": "bosch"
     },
     {
+      "id": "siemens",
+      "ten": "Siemens",
+      "bangMa": "chauau"
+    },
+    {
+      "id": "aeg",
+      "ten": "AEG",
+      "bangMa": "chauau"
+    },
+    {
+      "id": "miele",
+      "ten": "Miele",
+      "bangMa": "chauau"
+    },
+    {
       "id": "munchen",
       "ten": "Munchen",
       "bangMa": "chung"
@@ -55,7 +70,8 @@
   "ghiChuBangMa": {
     "bosch": "Theo tài liệu hỗ trợ của Bosch. Giữ phím vùng nấu để xem mã đầy đủ.",
     "chefs": "Theo trang hỗ trợ của Chef's.",
-    "chung": "Bảng mã phổ biến của bếp từ phổ thông — nghĩa có thể khác theo đời máy. Gửi ảnh mã lỗi qua Zalo để thợ xác nhận."
+    "chung": "Bảng mã phổ biến của bếp từ phổ thông — nghĩa có thể khác theo đời máy. Gửi ảnh mã lỗi qua Zalo để thợ xác nhận.",
+    "chauau": "Mã lỗi bếp châu Âu khác nhau theo từng model. Chụp ảnh mã lỗi và tem thông số dưới đáy bếp, gửi qua Zalo để thợ xác nhận chính xác."
   },
   "hienTuong": [
     {
@@ -392,6 +408,7 @@
         ],
         "nguon": ""
       }
-    ]
+    ],
+    "chauau": []
   }
 }
