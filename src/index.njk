@@ -253,7 +253,7 @@ title: false
       <dl class="mt-5 space-y-3 text-gray-800">
         <div class="flex gap-3"><dt class="w-28 shrink-0 text-gray-500">Hotline</dt><dd class="font-bold"><a href="tel:{{ lienhe.phone1 | telLink }}" data-call class="text-call">{{ lienhe.phone1 }}</a>{% if lienhe.phone2 %} · <a href="tel:{{ lienhe.phone2 | telLink }}" data-call class="text-call">{{ lienhe.phone2 }}</a>{% endif %}</dd></div>
         <div class="flex gap-3"><dt class="w-28 shrink-0 text-gray-500">Zalo</dt><dd class="font-bold"><a href="{{ zaloUrl }}" target="_blank" rel="noopener" data-zalo class="text-zalo">{{ lienhe.zalo }}</a></dd></div>
-        {% if lienhe.facebook %}<div class="flex gap-3"><dt class="w-28 shrink-0 text-gray-500">Facebook</dt><dd class="font-bold"><a href="{{ lienhe.facebook }}" target="_blank" rel="noopener" class="text-[#1877f2] hover:underline">Fanpage Quang Nga{% if lienhe.facebookFollowers %} ({{ lienhe.facebookFollowers }} theo dõi){% endif %}</a></dd></div>{% endif %}
+        {% if lienhe.facebook %}<div class="flex gap-3"><dt class="w-28 shrink-0 text-gray-500">Facebook</dt><dd class="font-bold"><a href="{{ lienhe.facebook }}" target="_blank" rel="noopener" class="text-[#0b5fcc] hover:underline">Fanpage Quang Nga{% if lienhe.facebookFollowers %} ({{ lienhe.facebookFollowers }} theo dõi){% endif %}</a></dd></div>{% endif %}
         <div class="flex gap-3"><dt class="w-28 shrink-0 text-gray-500">Giờ làm việc</dt><dd>{{ kinhdoanh.gioLamViec }}</dd></div>
         <div class="flex gap-3"><dt class="w-28 shrink-0 text-gray-500">Khu vực</dt><dd>{{ kinhdoanh.khuVuc }}</dd></div>
         {% if lienhe.address %}<div class="flex gap-3"><dt class="w-28 shrink-0 text-gray-500">Địa chỉ</dt><dd>{{ lienhe.address }}</dd></div>{% endif %}
