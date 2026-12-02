@@ -143,3 +143,19 @@ collections:
           - { label: "Nhãn chuyển đổi: bấm Gọi", name: "adsLabelGoi", widget: "string", required: false, hint: "Phần sau dấu / trong send_to" }
           - { label: "Nhãn chuyển đổi: bấm Zalo", name: "adsLabelZalo", widget: "string", required: false }
           - { label: "Nhãn chuyển đổi: gửi form đặt lịch", name: "adsLabelForm", widget: "string", required: false }
+
+      - name: "danhgia"
+        label: "Phản hồi khách hàng"
+        file: "src/_data/danhgia.json"
+        description: "CHỈ nhập phản hồi THẬT của khách (tin nhắn Zalo, đánh giá Facebook/Google). Che số điện thoại trước khi tải ảnh. Danh sách trống thì web tự ẩn mục này."
+        fields:
+          - label: "Danh sách phản hồi"
+            name: "items"
+            widget: "list"
+            summary: "{{fields.ten}} — {{fields.khuVuc}}"
+            fields:
+              - { label: "Tên khách (VD: Chị Lan)", name: "ten", widget: "string" }
+              - { label: "Khu vực (VD: Cầu Giấy)", name: "khuVuc", widget: "string", required: false }
+              - { label: "Nội dung phản hồi", name: "noiDung", widget: "text", required: false }
+              - { label: "Ảnh chụp tin nhắn/đánh giá (đã che SĐT)", name: "anh", widget: "image", required: false }
+              - { label: "Nguồn", name: "nguon", widget: "select", options: ["Zalo", "Facebook", "Google"], required: false }
