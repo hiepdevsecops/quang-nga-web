@@ -26,8 +26,9 @@
   document.addEventListener("click", function (e) {
     var a = e.target.closest("[data-call],[data-zalo]");
     if (!a) return;
-    if (a.hasAttribute("data-call")) track("click_call", { link_url: a.getAttribute("href") }, "adsLabelGoi");
-    else track("click_zalo", {}, "adsLabelZalo");
+    var vt = a.getAttribute("data-track") || a.id || "";
+    if (a.hasAttribute("data-call")) track("click_call", { link_url: a.getAttribute("href"), vi_tri: vt }, "adsLabelGoi");
+    else track("click_zalo", { vi_tri: vt }, "adsLabelZalo");
   });
   if (location.pathname === "/cam-on/") track("generate_lead", { form: "dangky" }, "adsLabelForm");
 
@@ -104,8 +105,8 @@
   var codesNote = $("[data-codes-note]", tool);
 
   function brand() {
-    var r = $("input[name=hang]:checked", tool);
-    return T.hang.filter(function (h) { return h.id === (r && r.value); })[0] || T.hang[0];
+    var sel = $("[data-hang]", tool);
+    return T.hang.filter(function (h) { return h.id === (sel && sel.value); })[0] || T.hang[0];
   }
 
   function renderCodes() {
@@ -201,19 +202,18 @@
       $$("[data-panel]", tool).forEach(function (pn) { pn.classList.toggle("hidden", pn.getAttribute("data-panel") !== name); });
     }
   });
-  $$("input[name=hang]", tool).forEach(function (r) {
-    r.addEventListener("change", function () {
-      renderCodes();
-      if (state.pick && state.pick.indexOf("ht:") === 0) pick(state.pick);
-      else { state.pick = null; result.classList.add("hidden"); }
-    });
+  var hangSel = $("[data-hang]", tool);
+  if (hangSel) hangSel.addEventListener("change", function () {
+    renderCodes();
+    if (state.pick && state.pick.indexOf("ht:") === 0) pick(state.pick);
+    else { state.pick = null; result.classList.add("hidden"); }
   });
   renderCodes();
   // Chip hang o hero: chon san hang trong cong cu
   $$("[data-brand]").forEach(function (chip) {
     chip.addEventListener("click", function () {
-      var r = $("input[name=hang][value='" + chip.getAttribute("data-brand") + "']", tool);
-      if (r && !r.checked) { r.checked = true; r.dispatchEvent(new Event("change")); }
+      var v = chip.getAttribute("data-brand");
+      if (hangSel && hangSel.value !== v && hangSel.querySelector("option[value='" + v + "']")) { hangSel.value = v; hangSel.dispatchEvent(new Event("change")); }
     });
   });
 

@@ -10,7 +10,7 @@ export default function () {
   return {
     ...d,
     anSo: true,
-    phiKiemTra: "Phí kiểm tra (nếu có) được báo rõ trước khi thợ đến",
+    phiKiemTra: "Báo rõ phí kiểm tra trước khi thợ đến, không phát sinh thêm",
     phiKiemTraNgan: "báo phí rõ trước khi đến",
     thoiGianCoMat: "",
     baoHanh: "có thời hạn rõ ràng",
