@@ -58,7 +58,7 @@ Nếu đã loại trừ các trường hợp trên mà bếp vẫn tự tắt �
 - **Khe thoát gió bị bịt** — bếp âm lắp trong hộc tủ kín, không chừa khe; bếp đơn đặt trên khăn, sát tường;
 - **Keo tản nhiệt khô** sau nhiều năm dùng;
 
-…thì nhiệt độ bên trong tăng nhanh, cảm biến báo quá nhiệt và bếp tự ngắt. Bếp Bosch báo **F2 / F4** (mạch điện tử quá nóng), bếp phổ thông hay báo **E1** hoặc **E3**.
+…thì nhiệt độ bên trong tăng nhanh, cảm biến báo quá nhiệt và bếp tự ngắt. Bếp Bosch báo **F2 / F4** (mạch điện tử quá nóng), bếp phổ thông hay báo **E1** hoặc **E3** (xem riêng bài [bếp từ báo lỗi E3](/bai-viet/bep-tu-bao-loi-e3/)).
 
 <figure>
   <img src="/uploads/thuc-te/than-bep-va-quat-tan-nhiet.jpg" alt="Thân bếp từ tháo mặt kính, lộ quạt tản nhiệt và bo mạch" sizes="(min-width: 768px) 360px, 100vw">
